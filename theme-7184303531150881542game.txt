@@ -1,0 +1,2963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Games Online | Free Games at Just Gamezu – Enjoy Free Online Gaming </title>
+    <meta name="description" content="Play top-rated free online browser games including Body Drop 3D, Racing Horizon, Garry's Mod Web, Basket Blitz 2, Soldier of Homeland, G-Wagon City Driver, Super Rock Climber, and Wolf Life Simulator with zero downloads.">
+    <meta name="keywords" content="free online games, 3d games, physics ragdoll, car racing, g-wagon city driver, body drop 3d, racing horizon, garrys mod web, basket blitz 2, soldier of homeland, super rock climber, wolf life simulator, unblocked games, browser games">
+    <meta name="author" content="JustGamezu">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://JustGamezu.blogspot.com/">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JustGamezu - 100% Free Online Browser Games & Arcade">
+    <meta property="og:description" content="Instant play 3D games, physics ragdolls, supercars, tactical shooters, and wildlife simulators with 60 FPS performance and zero downloads.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://JustGamezu.blogspot.com/">
+    <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJypOWbNawefCiaiV_Mvw-ValIPKmPijUHCSMXWDkfnWEzfwAcWKzJ-nPjGWiI3KN6bkiY1k9z27Nu_ZIDD1zGPj8b5xbEbahsI7oztc8ywmIEEZ1Y1ylYZ6ts2V3s4yvyitUR1mnBlDNlgpOQC5bVftZB44WGYOTenG8dh3trs6nQwFmI2-s3r33u-3Az/w200-h198/3d.png">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JustGamezu - Play Top Free Online Games">
+    <meta name="twitter:description" content="Instant browser play for Body Drop 3D, Racing Horizon, Garry's Mod, Basket Blitz 2, Soldier of Homeland, G-Wagon City Driver, Super Rock Climber & Wolf Life Simulator.">
+    <meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJypOWbNawefCiaiV_Mvw-ValIPKmPijUHCSMXWDkfnWEzfwAcWKzJ-nPjGWiI3KN6bkiY1k9z27Nu_ZIDD1zGPj8b5xbEbahsI7oztc8ywmIEEZ1Y1ylYZ6ts2V3s4yvyitUR1mnBlDNlgpOQC5bVftZB44WGYOTenG8dh3trs6nQwFmI2-s3r33u-3Az/w200-h198/3d.png">
+
+    <!-- Google AdSense Exact Script -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3998059030448076"
+         crossorigin="anonymous"></script>
+
+    <!-- Schema.org JSON-LD Structured Data: WebSite & 8 VideoGame Entities -->
+    <script type="application/ld+json">
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "JustGamezu",
+        "url": "https://JustGamezu.blogspot.com/",
+        "description": "High-performance curated online gaming portal featuring 3D, physics, action, racing, and simulation browser games with zero downloads.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://JustGamezu.blogspot.com/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Body Drop 3D",
+        "description": "Hilarious 3D physics ragdoll simulation with obstacle courses and bouncy kinetic pads.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJypOWbNawefCiaiV_Mvw-ValIPKmPijUHCSMXWDkfnWEzfwAcWKzJ-nPjGWiI3KN6bkiY1k9z27Nu_ZIDD1zGPj8b5xbEbahsI7oztc8ywmIEEZ1Y1ylYZ6ts2V3s4yvyitUR1mnBlDNlgpOQC5bVftZB44WGYOTenG8dh3trs6nQwFmI2-s3r33u-3Az/w200-h198/3d.png",
+        "url": "https://JustGamezu.blogspot.com/#play-body-drop-3d",
+        "genre": ["Physics", "Puzzle", "3D"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Racing Horizon",
+        "description": "High-speed 3D highway racer with rush-hour traffic weaving and intense police pursuit evasion.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOD_j0UAJQrfsurJhcriIgKje-m50Qty0mCyxBBY4KXDIbqRveTlUEZPpA_Lwbq3CyONS9JQxEs1EBdSheQPCQP0qnGJnFudKCmgIVj7WLm5PoHEzVxM7KW4IFgmoETmurZfWCZn988faVZjG0mNQIUHYcuoYPJaF_ziDPPEHCFTsbysKbl3pW-0uTRxQr/w200-h200/racing%20Horizon.png",
+        "url": "https://JustGamezu.blogspot.com/#play-racing-horizon",
+        "genre": ["Racing", "Simulation", "Action"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Garry's Mod Web",
+        "description": "Boundless 3D physics sandbox where players manipulate gravity and spawn ragdolls and props.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicPUCRvD7Medn7GPzItxOmHTm9B1q5daKGFNXGljmMX7U0fHsDaU-MovPwQh5fSGZurI0QmWzvP1ute07_hyYFpt8lq7Sn5FW-3_BcrplPCa_C4Qy7gxPQps64jcE0z18cXjnKSL54vKrhsYlx1B9s6GxOlmru799VkWpK7d9Qz9u-sCVhYQRhz4uJIFFT/w200-h200/graays%20mod.png",
+        "url": "https://JustGamezu.blogspot.com/#play-garrys-mod",
+        "genre": ["Physics", "Sandbox", "3D"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Basket Blitz 2",
+        "description": "Addictive flick and swipe arcade basketball shootout with moving hoops and multiplier swishes.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFpk79yHa0F3Cs0qDr9Q-KQpULECz5S5pF5xurUk4yNgY2k60pD0iXQig2KUqtU-9H3He-zUL-QsjgzDlfxxjdnejF8zMCRKpp3CtU7T8cWS_nrsYD417MXN0npsMFHHofBxPIPxBlOqHFW_iH_lM5piOrP4KRqRsr6v8Ol33XDgXN7d7fvz0KGJ-TvAk8/w200-h200/baskit%20ball.png",
+        "url": "https://JustGamezu.blogspot.com/#play-basket-blitz-2",
+        "genre": ["Sports", "Arcade", "Physics"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Soldier of Homeland: Sahara",
+        "description": "Tactical 3D military shooter set in the Sahara desert featuring covert laboratory infiltration missions.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkVA1OGwd1aGOQu96K-uNV1ttn54eIipyxMVtoTRCkuP72BoXc-S9ANBc0kJIQB_Dl6YebxFrJGKEKFSxCUzphRm2wmnM_tcW9uMBjabTlBvCGx87euTOOFVgJQJt4F5K7JVD51hxI4u6UeoQvZeU3Xfa-bWS-nDgEuXrWdoCNs_yiisp45Bh4C8ydURkn/w200-h200/Soldier%20of%20Homland.png",
+        "url": "https://JustGamezu.blogspot.com/#play-soldier-of-homeland-sahara",
+        "genre": ["Action", "Shooter", "Tactical"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "G-Wagon City Driver",
+        "description": "Immersive 3D luxury SUV simulation featuring City Cruise, 4x4 Offroad trails, and Police Pursuits.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh82FJAvTVFerWqb532iT8vPmnH1K8_BeO-INHQZjFMUSx1R1l3cC-Flg3vujb4P8rFr9T63yPDdxTGj1aE26UlArvpabphIRYUNqMytx9jPzGW17zOd98_oT_7Furf_6SP41OKx84vYes2rqyGAMQYGYCsjhsDtXW6WPizr8hPTq33yurynaAPzEeSXmxt/w200-h200/racing%20driving.png",
+        "url": "https://JustGamezu.blogspot.com/#play-g-wagon-city-driver",
+        "genre": ["Driving", "Simulation", "Offroad"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Super Rock Climber",
+        "description": "Challenging ragdoll physics climbing game with treacherous cliffs and timed vertical challenges.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7qCGhfKjZbfLR_KlhT9RTUMUFgwtJFkBaN4Wvdl9et-nZI5cX15wGDPrQNHegzMXNWF8Ye2YU8rGCE06hTLHDYVKkl4c5oKHO3lqU-ENFCt40vS5y5tXPsm4rQXP4wl-5pDTwOXi3YrUNh_IvyvsxmNiUsRCkKYiqaZr1fuK2EvybPqbWMpkQ5Pq8-5w8/w200-h200/super%20rock%20climer.png",
+        "url": "https://JustGamezu.blogspot.com/#play-super-rock-climber",
+        "genre": ["Climbing", "Physics", "Ragdoll"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Wolf Life Simulator",
+        "description": "Realistic wild wolf animal simulator with pack dynamics, prey hunting, and alpine exploration.",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV2aKlt3W6y61ywJcFgBrYRn0j8YSjc3Vz9LsYXhNq30cIdU05XEbax1JphRnsLGciqW3SVXWMrxTx1fidLBcbnjFwMhgOEZf_3L5s7yPxOLoRlDze3GRWIEhbxqxt8_vM3wTLgwVPzfL9WR_AluURwcTcX6VOZ2FgX2o4ixjbgvFG2DDBw0P7qLQu0_6A/w200-h200/wolf%20life.png",
+        "url": "https://JustGamezu.blogspot.com/#play-wolf-life-simulator",
+        "genre": ["Simulation", "Survival", "Wildlife"],
+        "gamePlatform": "Web Browser",
+        "applicationCategory": "Game"
+      }
+    ]
+    </script>
+
+    <style>
+        :root {
+            --bg-body: #0b0f19;
+            --bg-surface: #121826;
+            --bg-card: #182238;
+            --border-color: #24344d;
+            --primary: #00ff88;
+            --primary-cyan: #00e5ff;
+            --primary-orange: #ff6b00;
+            --primary-emerald: #10b981;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --shadow-card: 0 10px 25px rgba(0, 0, 0, 0.45);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', Helvetica, Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-body);
+        }
+
+        body {
+            background-color: var(--bg-body);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(0, 255, 136, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(0, 229, 255, 0.08) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 15px 20px 40px;
+        }
+
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+        }
+
+        /* Top Navigation Header */
+        header.site-header {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 16px 24px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.45rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+        .brand-logo span.dot {
+            color: var(--primary);
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        .nav-menu a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            padding: 8px 14px;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s ease;
+        }
+        .nav-menu a:hover, .nav-menu a.active {
+            color: #ffffff;
+            background: rgba(0, 255, 136, 0.15);
+            text-decoration: none;
+        }
+        .search-box {
+            position: relative;
+            min-width: 240px;
+        }
+        .search-box input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            padding: 10px 18px 10px 38px;
+            color: #ffffff;
+            font-size: 0.9rem;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+        .search-box input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.25);
+        }
+        .search-box .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* AdSense Responsive Units */
+        .ad-banner-box {
+            background: rgba(18, 24, 38, 0.7);
+            border: 1px dashed rgba(255, 255, 255, 0.12);
+            border-radius: var(--radius-md);
+            padding: 15px;
+            margin: 20px 0;
+            text-align: center;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Category Filter Bar */
+        .category-filter-bar {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding: 10px 0 18px;
+            margin-bottom: 20px;
+            scrollbar-width: thin;
+        }
+        .filter-pill {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .filter-pill:hover, .filter-pill.active {
+            background: var(--primary);
+            color: #0b0f19;
+            border-color: var(--primary);
+            box-shadow: 0 4px 15px rgba(0, 255, 136, 0.35);
+        }
+
+        /* SPA Views Management */
+        .spa-view {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .spa-view.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Section Headings */
+        .section-header-block {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .badge-count {
+            background: rgba(0, 255, 136, 0.15);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            font-size: 0.78rem;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-weight: 700;
+        }
+
+        /* Small Game Cards (Nano Grid) - Rest Same */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+            gap: 12px;
+            margin-bottom: 35px;
+        }
+        @media (max-width: 600px) {
+            .games-grid {
+                grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+                gap: 8px;
+            }
+        }
+        .game-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            position: relative;
+            cursor: pointer;
+            text-decoration: none;
+            user-select: none;
+        }
+        .game-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 8px 22px rgba(0, 255, 136, 0.35);
+        }
+        .card-thumb-wrap {
+            position: relative;
+            width: 100%;
+            height: 110px;
+            background: #000;
+            overflow: hidden;
+        }
+        @media (max-width: 600px) {
+            .card-thumb-wrap { height: 95px; }
+        }
+        .card-thumb-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .game-card:hover .card-thumb-wrap img {
+            transform: scale(1.08);
+        }
+        .card-play-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.6);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(0, 255, 136, 0.95);
+            color: #0b0f19;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            box-shadow: 0 0 14px rgba(0, 255, 136, 0.6);
+            opacity: 0;
+            transition: all 0.2s ease;
+            pointer-events: none;
+            z-index: 3;
+        }
+        .game-card:hover .card-play-overlay {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        .card-badge-rating {
+            position: absolute;
+            top: 6px;
+            left: 6px;
+            background: rgba(11, 15, 25, 0.85);
+            color: #ffd600;
+            font-size: 0.68rem;
+            font-weight: 800;
+            padding: 2px 5px;
+            border-radius: 4px;
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+        .card-badge-plays {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: rgba(11, 15, 25, 0.85);
+            color: var(--primary);
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 2px 5px;
+            border-radius: 4px;
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+        .card-body {
+            padding: 8px 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            background: var(--bg-card);
+        }
+        .card-title {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #ffffff;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            line-height: 1.2;
+            text-align: center;
+            margin: 0;
+        }
+        .card-genre {
+            font-size: 0.64rem;
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Game Theater Modal */
+        .game-theater-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 99999;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .game-theater-modal.active {
+            display: flex;
+        }
+        .theater-backdrop {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(11, 15, 25, 0.92);
+            backdrop-filter: blur(10px);
+        }
+        .theater-window {
+            position: relative;
+            z-index: 2;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            width: 100%;
+            max-width: 1040px;
+            max-height: 94vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            display: flex;
+            flex-direction: column;
+        }
+        .theater-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(18, 24, 38, 0.95);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .theater-title-wrap h2 {
+            font-size: 1.3rem;
+            color: #ffffff;
+            margin: 0;
+        }
+        .theater-title-wrap p {
+            font-size: 0.85rem;
+            color: var(--primary);
+            margin: 2px 0 0;
+        }
+        .theater-btn-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .theater-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-color);
+            color: #ffffff;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .theater-btn:hover {
+            background: rgba(255, 255, 255, 0.16);
+            border-color: var(--primary);
+        }
+        .theater-btn.close {
+            background: #ef4444;
+            border-color: #dc2626;
+        }
+        .theater-btn.close:hover {
+            background: #dc2626;
+        }
+        .theater-stage {
+            width: 100%;
+            height: 580px;
+            background: #000;
+            position: relative;
+        }
+        .theater-stage iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+        .theater-meta-body {
+            padding: 24px;
+            background: var(--bg-card);
+        }
+
+        /* Generic Content Box for Static Pages */
+        .content-article-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-card);
+        }
+        .content-article-box h1 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 10px;
+        }
+        .content-article-box h2 {
+            font-size: 1.45rem;
+            color: var(--primary);
+            margin: 28px 0 12px;
+        }
+        .content-article-box h3 {
+            font-size: 1.2rem;
+            color: #38bdf8;
+            margin: 20px 0 8px;
+        }
+        .content-article-box p {
+            font-size: 1rem;
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        .content-article-box ul, .content-article-box ol {
+            margin: 14px 0 20px 28px;
+            color: #cbd5e1;
+            line-height: 1.75;
+        }
+        .content-article-box li {
+            margin-bottom: 10px;
+        }
+        .highlight-callout {
+            background: rgba(0, 255, 136, 0.08);
+            border-left: 4px solid var(--primary);
+            padding: 18px 24px;
+            border-radius: var(--radius-sm);
+            margin: 24px 0;
+            color: #e2e8f0;
+        }
+
+        /* Interactive Contact Form */
+        .contact-form-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 28px;
+            margin-top: 24px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 0.92rem;
+            color: #f1f5f9;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            color: #ffffff;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .form-control:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .btn-submit {
+            background: linear-gradient(135deg, var(--primary), #00cc6a);
+            color: #0b0f19;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 255, 136, 0.45);
+        }
+
+        /* 11 Partner Tools Ecosystem Grid */
+        .partner-tools-section {
+            background: linear-gradient(135deg, rgba(18, 24, 38, 0.9), rgba(11, 15, 25, 0.98));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            margin: 40px 0 30px;
+            box-shadow: var(--shadow-card);
+        }
+        .partner-tools-section h3 {
+            font-size: 1.35rem;
+            color: #38bdf8;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .partner-tools-section p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .partner-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+        }
+        .partner-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 14px 18px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .partner-card:hover {
+            border-color: #38bdf8;
+            background: rgba(56, 189, 248, 0.08);
+            transform: translateY(-2px);
+        }
+        .partner-card strong {
+            color: #93c5fd;
+            font-size: 0.95rem;
+        }
+        .partner-card span {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            line-height: 1.4;
+        }
+
+        /* Toast Confirmation */
+        .toast-popup {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: var(--primary);
+            color: #0b0f19;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            box-shadow: 0 10px 25px rgba(0, 255, 136, 0.5);
+            z-index: 999999;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        .toast-popup.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer.site-footer {
+            border-top: 1px solid var(--border-color);
+            padding: 35px 20px 20px;
+            margin-top: 50px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+        .footer-nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .footer-nav a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 820px) {
+            .contact-form-grid { grid-template-columns: 1fr; }
+            .theater-stage { height: 420px; }
+            header.site-header { flex-direction: column; text-align: center; }
+            .search-box { width: 100%; }
+        }
+        @media (max-width: 480px) {
+            .theater-stage { height: 300px; }
+            .games-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- Header -->
+        <header class="site-header" role="banner">
+            <a href="#home" onclick="showView('home'); return false;" class="brand-logo" aria-label="JustGamezu Home">
+                <span>🎮</span> Just Gamezu<span</span>
+            </a>
+
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="siteGameSearch" placeholder="Search 90+ games by title or genre..." oninput="handleGameSearch(this.value)" aria-label="Search games">
+            </div>
+
+            <nav aria-label="Main Navigation">
+                <ul class="nav-menu">
+                    <li><a href="#home" onclick="showView('home'); return false;" class="nav-link active" data-view="home">Home</a></li>
+                    <li><a href="#blog" onclick="showView('blog'); return false;" class="nav-link" data-view="blog">Gaming Blog</a></li>
+                    <li><a href="#about" onclick="showView('about'); return false;" class="nav-link" data-view="about">About Us</a></li>
+                    <li><a href="#contact" onclick="showView('contact'); return false;" class="nav-link" data-view="contact">Contact</a></li>
+                    <li><a href="#privacy" onclick="showView('privacy'); return false;" class="nav-link" data-view="privacy">Privacy</a></li>
+                    <li><a href="#disclaimer" onclick="showView('disclaimer'); return false;" class="nav-link" data-view="disclaimer">DMCA</a></li>
+                    <li><a href="#terms" onclick="showView('terms'); return false;" class="nav-link" data-view="terms">Terms</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Top AdSense Banner -->
+        <aside class="ad-banner-box" aria-label="Advertisement Banner">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-3998059030448076"
+                 data-ad-slot="1234567890"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+        </aside>
+
+        <!-- Category Filters -->
+        <div class="category-filter-bar" role="navigation" aria-label="Game Category Filters">
+            <button class="filter-pill active" onclick="filterGamesByCategory('all', this)">⚡ All Games</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('featured', this)">🔥 Hero Spotlight</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('3d', this)">🌐 3D WebGL</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('racing', this)">🏎️ Car Racing</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('action', this)">🎯 Action & Sniper</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('physics', this)">🧗 Physics & Climbing</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('simulation', this)">🐺 Simulation</button>
+            <button class="filter-pill" onclick="filterGamesByCategory('sports', this)">🏀 Sports & Hoops</button>
+        </div>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 1: HOME ARCADE (GAMES CATALOG & HERO SPOTLIGHT) -->
+        <!-- =================================================================== -->
+        <main id="view-home" class="spa-view active">
+            <div class="section-header-block">
+                <h1 class="section-title"><span>🔥</span> Featured Spotlight Hits (Official 8 User Games)</h1>
+                <span class="badge-count" id="gamesCountBadge">101 Titles Available</span>
+            </div>
+
+            <!-- Games Grid Container -->
+            <div class="games-grid" id="mainGamesGrid">
+                <!-- Dynamically Rendered & Pre-Rendered Game Cards -->
+            </div>
+        </main>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 2: ABOUT US -->
+        <!-- =================================================================== -->
+        <section id="view-about" class="spa-view">
+            <article class="content-article-box">
+                <h1>About JustGamezu</h1>
+                <p>
+                    Welcome to <strong>JustGamezu</strong>, an independent online gaming portal built for desktop, tablet, and mobile web players who appreciate instant, high-octane gaming without intrusive paywalls or mandatory client downloads.
+                </p>
+
+                <h2>Our Curatorial Standards: The 60 FPS Philosophy</h2>
+                <p>
+                    The web is flooded with ad-bloated portals hosting sluggish, broken games. JustGamezu was founded by gamers and web developers to solve this problem. Every title in our catalog undergoes rigorous quality checks:
+                </p>
+                <ul>
+                    <li><strong>Locked 60 FPS WebGL Execution:</strong> Optimized shaders ensuring buttery smooth rendering on budget office laptops, Chromebooks, and smartphones alike.</li>
+                    <li><strong>Instant Zero-Install Accessibility:</strong> Powered by modern HTML5, WebGL 2.0, and WebAssembly, all games execute immediately inside your browser.</li>
+                    <li><strong>Unobtrusive Player Experience:</strong> No intrusive forced pop-unders, hidden malware, or aggressive tracking walls.</li>
+                </ul>
+
+                <h2>The Technology Under Our Hood</h2>
+                <p>
+                    JustGamezu is designed with a ultra-fast decoupled web architecture. Assets are cached across global Edge Content Delivery Networks (CDNs) so game bytes reach you geographically faster regardless of whether you're connecting from New York, London, Tokyo, or Lahore. We also leverage browser <code>localStorage</code> to store your favorites and preferences locally on your hardware with total privacy.
+                </p>
+
+                <div class="highlight-callout">
+                    <p style="margin:0;">
+                        <strong>🎮 Developer Submissions:</strong> Are you an indie developer who built a high-performance HTML5 or WebGL game? We would love to feature your game to millions of players! Check out our <a href="#contact" onclick="showView('contact'); return false;" style="color:var(--primary); font-weight:700;">Developer Submission Portal</a>.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 3: CONTACT US & DEVELOPER SUBMISSIONS -->
+        <!-- =================================================================== -->
+        <section id="view-contact" class="spa-view">
+            <article class="content-article-box">
+                <h1>Contact JustGamezu & Developer Submissions</h1>
+                <p>
+                    Have a technical question, want to report a broken shader, or wish to pitch your indie browser game for syndication? Drop our engineering and curatorial team a message below:
+                </p>
+
+                <div class="contact-form-grid">
+                    <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="contactName">Your Name or Gamertag *</label>
+                            <input type="text" id="contactName" class="form-control" placeholder="e.g. Alex Rivers (@Striker99)" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" class="form-control" placeholder="name@domain.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Inquiry Category *</label>
+                            <select id="contactSubject" class="form-control" required style="background:var(--bg-surface);">
+                                <option value="Developer Submission">🚀 Game Developer Submission (Publish My Game)</option>
+                                <option value="Bug Report">🐛 Technical Bug or Broken Game Frame</option>
+                                <option value="DMCA Copyright">⚖️ DMCA or Copyright Notification</option>
+                                <option value="Partnership">🤝 Business & Advertising Partnership</option>
+                                <option value="General Feedback">💬 General Player Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message or Playable Demo Pitch *</label>
+                            <textarea id="contactMessage" class="form-control" rows="5" placeholder="Share your feedback, bug details (browser & OS), or playable game embed URL..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">🚀 Dispatch Message</button>
+                    </form>
+
+                    <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:24px;">
+                        <h3 style="color:var(--primary); margin-top:0;">⚡ Rapid Response Guidelines</h3>
+                        <p style="font-size:0.9rem; color:var(--text-muted); line-height:1.6;">
+                            Our team responds within 24–48 hours. For game developers, please ensure your playable demo meets our 60 FPS standard, supports HTTPS iframe embedding, and works on standard keyboard or touch controls.
+                        </p>
+                        <h4 style="color:#ffffff; margin:16px 0 6px;">Direct Channels:</h4>
+                        <p style="font-size:0.88rem; color:var(--text-muted); margin:0;">
+                            Email: <code>support@JustGamezu.com</code><br>
+                            Response Window: Mon - Fri (09:00 - 18:00 UTC)
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 4: PRIVACY POLICY -->
+        <!-- =================================================================== -->
+        <section id="view-privacy" class="spa-view">
+            <article class="content-article-box">
+                <h1>Privacy Policy (GDPR, CCPA & COPPA Compliant)</h1>
+                <p>
+                    At JustGamezu, accessible from <a href="https://JustGamezu.blogspot.com/" style="color:var(--primary);">https://JustGamezu.blogspot.com/</a>, the privacy of our visitors is paramount. This policy discloses how data is collected, used, and safeguarded.
+                </p>
+
+                <h2>1. Our Zero-Registration Policy</h2>
+                <p>
+                    JustGamezu does <strong>not</strong> require user registration, passwords, or credit card details to play our games. You can play every game instantly without creating a user account.
+                </p>
+
+                <h2>2. Cookies, Google AdSense & DART Cookies</h2>
+                <p>
+                    Google is a third-party vendor on our site. Google uses cookies, including DART cookies, to serve ads based on your prior visits to our site and other destinations across the web.
+                </p>
+                <p>
+                    Our site displays Google AdSense advertisements (Publisher ID: <code>ca-pub-3998059030448076</code>). Visitors may opt out of personalized ads at any time through Google Ads Settings: <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener" style="color:var(--primary);">https://www.google.com/settings/ads</a>.
+                </p>
+
+                <h2>3. Local Storage (localStorage)</h2>
+                <p>
+                    We store your saved favorite games and audio preferences exclusively inside your local browser via <code>localStorage</code>. This information stays on your personal device and is never transmitted to our remote servers.
+                </p>
+
+                <h2>4. COPPA Compliance (Children's Privacy)</h2>
+                <p>
+                    Protecting children online is of crucial importance. JustGamezu strictly complies with the Children's Online Privacy Protection Act (COPPA). We do not knowingly collect personal identifiable information from children under 13.
+                </p>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 5: DISCLAIMER & DMCA TAKEDOWN POLICY -->
+        <!-- =================================================================== -->
+        <section id="view-disclaimer" class="spa-view">
+            <article class="content-article-box">
+                <h1>Disclaimer & DMCA Copyright Notice</h1>
+                <p>
+                    All content, browser games, and multimedia demos provided on JustGamezu are published for general entertainment and leisure purposes.
+                </p>
+
+                <h2>1. Intellectual Property & Third-Party Games</h2>
+                <p>
+                    JustGamezu syndicates and indexes high-quality HTML5 and WebGL games with developer authorization, under open syndication protocols, or via official publisher APIs provided by GameDistribution, GameFlare, GamePix, and independent developers.
+                </p>
+                <p>
+                    All trademarks, logos, audio tracks, and game assets remain the exclusive copyright of their respective owners (including Facepunch Studios, GameDistribution, GameFlare, and GamePix).
+                </p>
+
+                <h2>2. Formal DMCA Notice Requirements</h2>
+                <p>
+                    If you believe that any material featured on JustGamezu infringes upon your copyright, you may submit a formal takedown request including:
+                </p>
+                <ol>
+                    <li>A physical or electronic signature of the copyright owner or authorized representative.</li>
+                    <li>Identification of the copyrighted work claimed to have been infringed.</li>
+                    <li>The specific URL link on JustGamezu where the contested material is located.</li>
+                    <li>Your full legal name, physical address, phone number, and verified email address.</li>
+                    <li>A good-faith statement confirming the disputed use is unauthorized.</li>
+                    <li>A statement under penalty of perjury that the notification is accurate.</li>
+                </ol>
+                <p>
+                    Submit DMCA takedown requests via our <a href="#contact" onclick="showView('contact'); return false;" style="color:var(--primary); font-weight:700;">Contact Form</a> under <em>"DMCA Copyright Notice"</em> for swift 24–48 hour action.
+                </p>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 6: TERMS OF SERVICE -->
+        <!-- =================================================================== -->
+        <section id="view-terms" class="spa-view">
+            <article class="content-article-box">
+                <h1>Terms of Service</h1>
+                <p>
+                    By accessing or playing games on JustGamezu, you agree to comply with and be bound by the following terms and acceptable use rules.
+                </p>
+
+                <h2>1. Acceptable Use & Fair Play</h2>
+                <p>
+                    You agree not to deploy automated scrapers, bot clickers, or DDoS tools against our servers. Furthermore, attempting to bypass iframe sandboxes or inject malicious cross-site scripting (XSS) is strictly prohibited.
+                </p>
+
+                <h2>2. "As-Is" Service Warranty</h2>
+                <p>
+                    JustGamezu provides browser games and website services on an "as-is" and "as-available" basis without warranties of any kind. We do not guarantee that game servers operated by third-party distributors will remain uninterrupted or error-free at all times.
+                </p>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- VIEW 7: GAMING BLOG & PRO STRATEGY GUIDES -->
+        <!-- =================================================================== -->
+        <section id="view-blog" class="spa-view">
+            <article class="content-article-box">
+                <h1>JustGamezu Pro Gaming Blog & Tactical Guides</h1>
+                <p>
+                    Level up your browser gaming skills with our curated, human-written editorial breakdowns, physics analyses, and speedrun tricks:
+                </p>
+
+                <h2>1. The Physics Sandbox Phenomenon: Garry's Mod, Body Drop 3D & Super Rock Climber</h2>
+                <p>
+                    Traditional linear games constrain players within rigid invisible corridors. But physics-driven sandboxes like <strong>Garry's Mod Web</strong>, <strong>Body Drop 3D</strong>, and <strong>Super Rock Climber</strong> treat Newtonian physics as the core gameplay loop.
+                </p>
+                <p>
+                    In <em>Body Drop 3D</em>, unpredictable ragdoll skeletal joints create emergent slapstick comedy as characters tumble across kinetic trampolines. Meanwhile, in <em>Super Rock Climber</em>, calculating rotational momentum and pendulum swing angles is the difference between cresting a granite peak and plummeting into the abyss.
+                </p>
+
+                <h2>2. Mastering Drift & Police Evasion: Racing Horizon & G-Wagon City Driver</h2>
+                <p>
+                    High-speed highway survival requires understanding tire slip angles. In <strong>Racing Horizon</strong>, executing a spacebar micro-drift breaks rear traction for a tenth of a second, shifting your vehicle laterally across three congested lanes without shedding velocity.
+                </p>
+                <p>
+                    In <strong>G-Wagon City Driver</strong>, commanding a heavy twin-turbo 4x4 SUV demands respect for higher centers of gravity. Tapping the brake before initiating turns transfers chassis weight to the front steering axle, eliminating understeer and leaving pursuing police cruisers crashing into oncoming traffic.
+                </p>
+
+                <h2>3. Ballistic Arc Physics in Basket Blitz 2</h2>
+                <p>
+                    Why do flat 30-degree flick shots consistently clang off the rim in <strong>Basket Blitz 2</strong>? Geometry explains the answer: at shallow angles, the basketball hoop's circular aperture appears as an elliptical sliver. Releasing shots at a steep 52-degree rainbow arc exposes the full circular rim diameter, sinking effortless combo swishes.
+                </p>
+
+                <h2>4. Apex Predator Survival: Wolf Life Simulator & Soldier of Homeland</h2>
+                <p>
+                    Whether infiltrating Sahara military research bases in <strong>Soldier of Homeland</strong> or leading a timber wolf pack in <strong>Wolf Life Simulator</strong>, surviving harsh environments demands stealth and discipline. In <em>Wolf Life Simulator</em>, always stalk prey downwind to prevent scent plumes from alerting herds, conserving burst sprint stamina for the final fatal pounce.
+                </p>
+            </article>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- UNIVERSAL 11 PARTNER TOOLS ECOSYSTEM SECTION -->
+        <!-- =================================================================== -->
+        <section class="partner-tools-section" aria-label="Partner Digital Toolkit">
+            <h3><span>🌐</span> Recommended Digital Toolkit & Partner Web Utilities</h3>
+            <p>
+                Enhance your gaming performance, clip sharing, web optimization, and daily digital workflows with our verified network partners:
+            </p>
+            <div class="partner-grid">
+                <a href="https://itsomnicaluculators.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🧮 ItsOmniCalculators</strong>
+                    <span>Gaming FPS calculations, display DPI, aspect ratios & unit tools.</span>
+                </a>
+                <a href="https://onlinewebtoolzz.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>⚡ OnlineWebToolzz</strong>
+                    <span>Real-time ping diagnostics, browser latency & network utility suite.</span>
+                </a>
+                <a href="https://webtoolforu.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🛠️ WebToolForU</strong>
+                    <span>Webmaster code formatters, syntax validators & developer beautifiers.</span>
+                </a>
+                <a href="https://webtoooolz.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🔧 WebToooolz</strong>
+                    <span>Productivity converters, text sanitizers & web settings tools.</span>
+                </a>
+                <a href="https://storehere4u.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🛒 StoreHere4U</strong>
+                    <span>Gaming peripherals, mechanical keyboards, mice & digital shop.</span>
+                </a>
+                <a href="https://ttquickdown.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>📥 TTQuickDown</strong>
+                    <span>High-speed TikTok video downloader for viral gaming highlights.</span>
+                </a>
+                <a href="https://ytvid-downloads.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🎬 YTVid-Downloads</strong>
+                    <span>Video & gaming soundtrack downloader in high-definition clarity.</span>
+                </a>
+                <a href="https://shartlnk.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🔗 ShartLnk</strong>
+                    <span>Smart URL shortener and redirect manager for multiplayer lobbies.</span>
+                </a>
+                <a href="https://www.seohere4free.online/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>🔍 SEOHere4Free</strong>
+                    <span>Free website SEO audits, speed benchmarks & meta tag generators.</span>
+                </a>
+                <a href="https://indexhere4u.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>⚡ IndexHere4U</strong>
+                    <span>Fast search engine pinger & rapid indexing submission suite.</span>
+                </a>
+                <a href="https://urdushayrihere.blogspot.com/" target="_blank" rel="noopener" class="partner-card">
+                    <strong>📖 UrduShayriHere</strong>
+                    <span>Classic & modern Urdu poetry, cultural literature & Ghazals portal.</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Bottom AdSense Banner -->
+        <aside class="ad-banner-box" aria-label="Advertisement Banner">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-3998059030448076"
+                 data-ad-slot="1122334455"
+                 data-ad-format="horizontal"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+        </aside>
+
+        <!-- Footer -->
+        <footer class="site-footer" role="contentinfo">
+            <div class="footer-nav">
+                <a href="#home" onclick="showView('home'); return false;">Home</a>
+                <a href="#blog" onclick="showView('blog'); return false;">Gaming Blog</a>
+                <a href="#about" onclick="showView('about'); return false;">About Us</a>
+                <a href="#contact" onclick="showView('contact'); return false;">Contact Us</a>
+                <a href="#privacy" onclick="showView('privacy'); return false;">Privacy Policy</a>
+                <a href="#disclaimer" onclick="showView('disclaimer'); return false;">Disclaimer & DMCA</a>
+                <a href="#terms" onclick="showView('terms'); return false;">Terms of Service</a>
+            </div>
+            <p>&copy; 2026 JustGamezu. All rights reserved. Third-party games belong to their respective creators.</p>
+        </footer>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- UNIVERSAL GAME THEATER MODAL (PLAYS ALL 8 USER GAMES) -->
+    <!-- =================================================================== -->
+    <div id="gameTheaterModal" class="game-theater-modal" role="dialog" aria-modal="true" aria-labelledby="theaterTitle">
+        <div class="theater-backdrop" onclick="closeGameTheater()"></div>
+        <div class="theater-window">
+            
+            <div class="theater-header">
+                <div class="theater-title-wrap">
+                    <h2 id="theaterTitle">Game Title</h2>
+                    <p id="theaterGenre">Genre & Publisher</p>
+                </div>
+                <div class="theater-btn-group">
+                    <button class="theater-btn" onclick="toggleTheaterFullscreen()" id="theaterFsBtn">
+                        <span>⛶</span> Fullscreen
+                    </button>
+                    <button class="theater-btn" onclick="reloadTheaterGame()">
+                        <span>🔄</span> Reload
+                    </button>
+                    <button class="theater-btn" onclick="toggleTheaterFavorite()" id="theaterFavBtn">
+                        <span>🤍</span> Favorite
+                    </button>
+                    <button class="theater-btn" onclick="shareTheaterGame()">
+                        <span>🔗</span> Share
+                    </button>
+                    <button class="theater-btn close" onclick="closeGameTheater()">
+                        ✕ Close
+                    </button>
+                </div>
+            </div>
+
+            <div class="theater-stage" id="theaterStage">
+                <iframe id="theaterIframe" src="" allow="autoplay; fullscreen" allowfullscreen title="Play Browser Game"></iframe>
+            </div>
+
+            <div class="theater-meta-body">
+                <h3 style="color:#ffffff; margin-bottom:8px;">Game Overview & Controls</h3>
+                <p id="theaterDescription" style="color:#cbd5e1; font-size:0.95rem; line-height:1.6; margin-bottom:12px;"></p>
+                <div id="theaterControls" style="color:var(--primary); font-size:0.9rem; font-weight:600;"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Toast Notification Popup -->
+    <div id="toastPopup" class="toast-popup">Notification message</div>
+
+    <!-- =================================================================== -->
+    <!-- ALL-IN-ONE JAVASCRIPT ENGINE (ROUTER, DATABASE, MODAL, CONTROLS) -->
+    <!-- =================================================================== -->
+    <script>
+        // Official 8 User Games Database
+        const JUST_GAMES = [
+  // ==========================================
+  // SECTION 0: FEATURED SHOWCASE GAMES (User Spotlight)
+  // ==========================================
+  {
+    id: "body-drop-3d",
+    title: "Body Drop 3D",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "Physics Ragdoll",
+    rating: 4.9,
+    plays: "1.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJypOWbNawefCiaiV_Mvw-ValIPKmPijUHCSMXWDkfnWEzfwAcWKzJ-nPjGWiI3KN6bkiY1k9z27Nu_ZIDD1zGPj8b5xbEbahsI7oztc8ywmIEEZ1Y1ylYZ6ts2V3s4yvyitUR1mnBlDNlgpOQC5bVftZB44WGYOTenG8dh3trs6nQwFmI2-s3r33u-3Az/w200-h198/3d.png",
+    playUrl: "body-drop-3d.html",
+    embedUrl: "https://play.gamepix.com/body-drop-3d/embed?sid=M4A10",
+    description: "Hilarious 3D physics ragdoll simulation. Drop characters through kinetic obstacle courses, bounce off pads, and hit targets.",
+    badge: "Spotlight"
+  },
+  {
+    id: "racing-horizon",
+    title: "Racing Horizon",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "3D Highway Racing",
+    rating: 4.9,
+    plays: "1.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOD_j0UAJQrfsurJhcriIgKje-m50Qty0mCyxBBY4KXDIbqRveTlUEZPpA_Lwbq3CyONS9JQxEs1EBdSheQPCQP0qnGJnFudKCmgIVj7WLm5PoHEzVxM7KW4IFgmoETmurZfWCZn988faVZjG0mNQIUHYcuoYPJaF_ziDPPEHCFTsbysKbl3pW-0uTRxQr/w200-h200/racing%20Horizon.png",
+    playUrl: "racing-horizon.html",
+    embedUrl: "https://www.gameflare.com/embed/racing-horizon/",
+    description: "High-speed 3D highway racer with traffic weaving, intense police pursuit, nitro boosts, and custom garage upgrades.",
+    badge: "Hot"
+  },
+
+  {
+    id: "garrys-mod",
+    title: "Garry's Mod Web",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "Physics Sandbox",
+    rating: 4.9,
+    plays: "2.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicPUCRvD7Medn7GPzItxOmHTm9B1q5daKGFNXGljmMX7U0fHsDaU-MovPwQh5fSGZurI0QmWzvP1ute07_hyYFpt8lq7Sn5FW-3_BcrplPCa_C4Qy7gxPQps64jcE0z18cXjnKSL54vKrhsYlx1B9s6GxOlmru799VkWpK7d9Qz9u-sCVhYQRhz4uJIFFT/w200-h200/graays%20mod.png",
+    playUrl: "garrys-mod.html",
+    embedUrl: "https://www.gameflare.com/embed/garry-s-mod/",
+    description: "Boundless 3D physics sandbox. Spawn ragdolls and props, build contraptions, and manipulate gravity with zero restrictions.",
+    badge: "Featured"
+  },
+  {
+    id: "basket-blitz-2",
+    title: "Basket Blitz 2",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Arcade Basketball",
+    rating: 4.8,
+    plays: "980K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFpk79yHa0F3Cs0qDr9Q-KQpULECz5S5pF5xurUk4yNgY2k60pD0iXQig2KUqtU-9H3He-zUL-QsjgzDlfxxjdnejF8zMCRKpp3CtU7T8cWS_nrsYD417MXN0npsMFHHofBxPIPxBlOqHFW_iH_lM5piOrP4KRqRsr6v8Ol33XDgXN7d7fvz0KGJ-TvAk8/w200-h200/baskit%20ball.png",
+    playUrl: "basket-blitz-2.html",
+    embedUrl: "https://www.gameflare.com/embed/basket-blitz-2/",
+    description: "Addictive flick and swipe basketball shootout with moving hoops, parabolic physics, and combo swish score multipliers.",
+    badge: "Trending"
+  },
+  {
+    id: "soldier-of-homeland-sahara",
+    title: "Soldier of Homeland: Sahara",
+    category: "fighting",
+    categoryName: "Action Games",
+    genre: "Tactical 3D Shooter",
+    rating: 4.9,
+    plays: "1.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkVA1OGwd1aGOQu96K-uNV1ttn54eIipyxMVtoTRCkuP72BoXc-S9ANBc0kJIQB_Dl6YebxFrJGKEKFSxCUzphRm2wmnM_tcW9uMBjabTlBvCGx87euTOOFVgJQJt4F5K7JVD51hxI4u6UeoQvZeU3Xfa-bWS-nDgEuXrWdoCNs_yiisp45Bh4C8ydURkn/w200-h200/Soldier%20of%20Homland.png",
+    playUrl: "soldier-of-homeland-sahara.html",
+    embedUrl: "https://www.gameflare.com/embed/soldier-of-homeland-sahara/",
+    description: "Patriotic 3D tactical shooter in the Sahara desert. Infiltrate rogue laboratories, neutralize bio-threats, and restore justice.",
+    badge: "Editor's Choice"
+  },
+  {
+    id: "g-wagon-city-driver",
+    title: "G-Wagon City Driver",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "4x4 SUV Simulation",
+    rating: 4.9,
+    plays: "1.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh82FJAvTVFerWqb532iT8vPmnH1K8_BeO-INHQZjFMUSx1R1l3cC-Flg3vujb4P8rFr9T63yPDdxTGj1aE26UlArvpabphIRYUNqMytx9jPzGW17zOd98_oT_7Furf_6SP41OKx84vYes2rqyGAMQYGYCsjhsDtXW6WPizr8hPTq33yurynaAPzEeSXmxt/w200-h200/racing%20driving.png",
+    playUrl: "g-wagon-city-driver.html",
+    embedUrl: "https://html5.gamedistribution.com/0db7851406a542f1a82d4000d1410d00/",
+    description: "Immersive 3D luxury SUV simulation featuring City Cruise, Offroad 4x4 trails, High-Speed Police Pursuits, and Free Drive with dog companion.",
+    badge: "Hot"
+  },
+  {
+    id: "super-rock-climber",
+    title: "Super Rock Climber",
+    category: "3d",
+    categoryName: "Physics Games",
+    genre: "Ragdoll Climbing",
+    rating: 4.9,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7qCGhfKjZbfLR_KlhT9RTUMUFgwtJFkBaN4Wvdl9et-nZI5cX15wGDPrQNHegzMXNWF8Ye2YU8rGCE06hTLHDYVKkl4c5oKHO3lqU-ENFCt40vS5y5tXPsm4rQXP4wl-5pDTwOXi3YrUNh_IvyvsxmNiUsRCkKYiqaZr1fuK2EvybPqbWMpkQ5Pq8-5w8/w200-h200/super%20rock%20climer.png",
+    playUrl: "super-rock-climber.html",
+    embedUrl: "https://html5.gamedistribution.com/20fccdd4884d49c192bc05c795f90773/?gd_sdk_referrer_url=https://www.example.com/games/{game-path}",
+    description: "Challenging ragdoll physics climbing adventure with treacherous mountain cliffs, timed ascent challenges, and dynamic grip mechanics.",
+    badge: "Trending"
+  },
+  {
+    id: "wolf-life-simulator",
+    title: "Wolf Life Simulator",
+    category: "adventure",
+    categoryName: "Simulation Games",
+    genre: "Wildlife Survival",
+    rating: 4.9,
+    plays: "1.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV2aKlt3W6y61ywJcFgBrYRn0j8YSjc3Vz9LsYXhNq30cIdU05XEbax1JphRnsLGciqW3SVXWMrxTx1fidLBcbnjFwMhgOEZf_3L5s7yPxOLoRlDze3GRWIEhbxqxt8_vM3wTLgwVPzfL9WR_AluURwcTcX6VOZ2FgX2o4ixjbgvFG2DDBw0P7qLQu0_6A/w200-h200/wolf%20life.png",
+    playUrl: "wolf-life-simulator.html",
+    embedUrl: "https://html5.gamedistribution.com/ce5722d11d38481183a7c66963f762d4/?gd_sdk_referrer_url=https://www.example.com/games/{game-path}",
+    description: "Immersive 3D wildlife animal simulator with realistic hunting, pack hierarchy dynamics, territorial rival battles, and alpine wilderness exploration.",
+    badge: "Hot"
+  },
+  // ==========================================
+  // SECTION 1: 3D GAMES (9 Games)
+  // ==========================================
+  {
+    id: "battle-royale-3d",
+    title: "Battle Royale 3D",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Shooting",
+    rating: 4.8,
+    plays: "1.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigx4D1V4a79bDrBXn7YbcWvCR6jj4oWupgk6j8U8uKbJTAyf5Y0fJyAhp3z1rLMi9f4Hb4RBQAEDfMtA8SBfuL-cnrcIX-dJ7IZs8lABVrhAF5fFtkssNoE5Lwnn_zHNGy9fUORccchp9S90ZswZ4nffBtk8vcT7-nIUV2zRuiuAkUOdADs7Vk-4gHAeI/s800/battle%20royal.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/combat-online/",
+    description: "Free online multiplayer battle royale survival shooting game with intense 3D PvP combat action. Parachute onto the island, scavenge weapons, and survive.",
+    badge: "Trending"
+  },
+  {
+    id: "cartoon-tanks-3d",
+    title: "Cartoon Tanks",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Action",
+    rating: 4.7,
+    plays: "890K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPu_iUlMat1BCQYKPknR_zyW_5pUSCK3YvPABLNSfrGpmoB92lm0RONa53ytmOyiOw726m_Cheu8aDKTe0WL93ELSbebDr0Jcdb-ISm4AqlglNLxJH-Hw7bRSjVm0pg7Ott9usFtTvr62Qbe4Xv_EM18PYBCnJmghpiUvFtfq3u0DkLlcqXjsTwzV5jtI/s800/cartoon%20tanks.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/evo-game.html",
+    embedUrl: "https://www.gameflare.com/embed/evo/",
+    description: "Fun, vibrant tank warfare game featuring cartoon graphics, destructive arena terrain, and tactical multiplayer artillery duels.",
+    badge: "Hot"
+  },
+  {
+    id: "soccer-cars-3d",
+    title: "Soccer Cars 3D",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Sports",
+    rating: 4.9,
+    plays: "2.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQdhHwvZFuvebUmX-oY1gDtn4si11AWamdvKTkWzWXjclpZDxZf4F5hE4wTSkZlykXGHFC6kM47NTWxLHdXsEsI6cwK6r62eWIlwwXVzLHWNNdvomIo46AQSXixsWa0sp3TacCVWrN9pZw8E3FQhuSIOM4-G9yBzSDLadLtuQSXLMIRdFpTgchll69A0U/s800/Soccar%20Car.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Rocket-powered vehicle soccer game with turbo boosts, aerial acrobatics, and adrenaline-pumping goals inside a closed dome.",
+    badge: "Popular"
+  },
+  {
+    id: "my-free-zoo-3d",
+    title: "My Free Zoo",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Simulation",
+    rating: 4.6,
+    plays: "650K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqBy_vW1DI1YGgTdOT7GJJF-zu2Ug4G2Vq9UANtMWxtlxBeplZfs4Pfu8gzbtJY1b3qLnIXEaMnGx2ZerVQlBf5USn1FDuL2Xq6U5hG7eud-T3xiiGriJW0Lq_Bnzbh44IzNICgOauxas25Z3aRAh-oaQZ6zp13qaSi7GU8YoTZjN3p9GNP5m_mLiXBiI/s800/freezoo.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Build, decorate, and manage your dream wildlife park with exotic animals, custom habitats, visitor attractions, and financial management.",
+    badge: "Relaxing"
+  },
+  {
+    id: "good-game-empire",
+    title: "Good Game Empire",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Strategy",
+    rating: 4.8,
+    plays: "1.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM6q6AeoiEdL0084vff69IUWPjxUb_dEcbHFhJ4Lfd5wznlVLkyVWT-91JZ-44kuFlw478c7gvzPfeZAEtdRassFSqNTesXoLJ6cSG-XXnVWQfdVIhauNw8mbHXhaSUVnjrTDGwcvG9o6BUlQT334uTsogn5hzFEUHe_P77GCHo55TeOagSH7kdfosjbA/s800/good%20game%20empire.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Construct an impregnable medieval castle, forge mighty alliances, command siege engines, and wage strategic conquest in a living world.",
+    badge: "Epic"
+  },
+  {
+    id: "cartoon-strike-3d",
+    title: "Cartoon Strike",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Shooting",
+    rating: 4.7,
+    plays: "940K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikkpfT1uttEVrFimrGq7_wncP_4SKiVE0hE7rt2OwI4GlLwKdV2r8mFPv1C5u8AvSqA0CnAmrJ8OpODpBgU3i1KJeXy4Uf3NHtENY0AgLNzgXcI2RpnuH00IZlojZnxMryPlGb2GMWTyZ3HI2tCjGTJan0KTU1GQSTthkH2ITAnidQkM7MVWRr9ovSCZk/s800/cartoon%20strike.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/whoes-dies-last-game.html",
+    embedUrl: "https://www.gameflare.com/embed/who-dies-last/",
+    description: "High-octane block-style first person shooter featuring competitive multiplayer maps, sniper rifles, SMGs, and customizable loadouts.",
+    badge: "Action"
+  },
+  {
+    id: "race-survival-3d",
+    title: "Race Survival",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Racing",
+    rating: 4.8,
+    plays: "780K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5WhniV6KW_uYgMxyOj8fmgvF7KyE2euFmfojmDqQDMTk1D-aSztbiFI1dSPk5tPOgfDFJPsOzprPoAd_5Zf771tlEOeweaU-4KTh7a7-olYrz4MAEdYOkPM6gOZaeG8LX0_AKVXpaf6VAZ7Lrq9EiAQzpcEPeEWJsAIthehTy-0spQipRC8Oe5PZLk30/s800/race%20servival.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Post-apocalyptic vehicular combat racing game. Armor your ride, mount machine guns, smash opponents, and survive high-speed chaos.",
+    badge: "Combat"
+  },
+  {
+    id: "combat-online-3d",
+    title: "Combat Online",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Shooting",
+    rating: 4.9,
+    plays: "3.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8fhA6GFJEgSBpsuBUSvTWzBbY1vWqKWuHHUVYNbxYKwl0t8JFhTMTRpp1dDMN33MeJXAFdI5JguqBnOAy6yZgGLzJCPLj4Opia81AgBR0NiM0rkscq4T5OcRdK5qcdFYGfbwzL_EI7kGUNWkNerM9Hh-r7LvQzKYjkazP3B5UdhcteTQP-s1hGbHQApA/s800/combat%20online%20ga.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/combat-online/",
+    description: "Classic Counter-Strike style tactical online browser FPS with community map creator, team deathmatch, defusal, and crisp gunplay.",
+    badge: "Top Rated"
+  },
+  {
+    id: "garrys-mod-sandbox",
+    title: "Garry's Mod Web",
+    category: "3d",
+    categoryName: "3D Games",
+    genre: "3D Sandbox",
+    rating: 4.8,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeWm6eSDhFevGaCzLcKAGV2EgruGqAxLEclqWbYNR8Q3LL9S80_Q3Ik5CRmRFwjEKMq2zldzyWc8p9fzXTUyYO3e_YqGm7Pd8GPdyr-X7hIeKZsvM3irQxZEUXuro7H-881BOUfmV7Xe8BXW2BSo0FNs4nrDYsbgL0o_haSzT4WyeXdE1kJkbYKgcdRCM/s800/grry%20mod.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/garrys-mod-game.html",
+    embedUrl: "https://www.gameflare.com/embed/garry-s-mod/",
+    description: "Infinite creative physics sandbox. Spawn ragdolls, test interactive contraptions, pilot custom vehicles, and build unconstrained creations.",
+    badge: "Creative"
+  },
+
+  // ==========================================
+  // SECTION 2: NINJA ACTION GAMES (9 Games)
+  // ==========================================
+  {
+    id: "3-foot-ninja",
+    title: "3 Foot Ninja",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Action",
+    rating: 4.8,
+    plays: "950K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP5kafWdplQPthn14_sV9bNl6NrSZCE15pGusGj3S66LjuJc8bDoqtdr1qYSQzCuCe6nwxsytBr2q6ouyYwwbj02qRrOh_tNBYiPy12PkxQaHdNwc3wSXUP_Ur02Aqy7nXYncTt2NtFWL6U5d9k81C1EV8khucOctG0s1GTxPq7zXaMUFMV60g5NpCvCA/s800/3FOOT%20NINIJA.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/3-foot-ninja-game.html",
+    embedUrl: "https://www.gameflare.com/embed/3-foot-ninja/",
+    description: "Legendary side-scrolling ninja blade fighter. Unleash katana combos, collect mystical scrolls, and conquer warlord fortresses.",
+    badge: "Retro"
+  },
+  {
+    id: "shadow-of-ninja-2",
+    title: "Shadow of Ninja 2",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Action",
+    rating: 4.7,
+    plays: "820K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9YrTlzi61rX1ukEeFXOMgNolPLL_vMRyEh4wduV_I4b3XmunSk-SY3KOd-sBwlCjiemI_lnTdbEsC4LBm9GGhYHYKIvtK1-z2jXUxzA-3UZTlZb_ZYX2yBhN5zyHSOfDV8319KulYG48DTZ19qkDQi8vqiQEL9Aw5uu0NVXLQ1mXB26w6HvKZSzi948/s800/stickey.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/shadow-of-ninja-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/shadow-of-the-ninja-2/",
+    description: "Stealth infiltration ninja platformer with shadow camouflage, silent shuriken eliminations, and deadly boss showdowns.",
+    badge: "Stealth"
+  },
+  {
+    id: "shadow-of-the-ninja-classic",
+    title: "Shadow of The Ninja",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Action",
+    rating: 4.6,
+    plays: "610K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5GKGhoMecRvQr9pHFIJX0Vj6zeSB31lOdnwHdDqIKf9rjeqmPUGYpEYRK01-tJT6Gpx-rgoLNcOGf45KAqwgcpTMaHhUVwhFYYFjpuh48z774sPMdCauzeOpOvtr6T1GfagJWaCkuenOHIgefnjw01pwICJDGh-o36dnDoeNHnN_Tx0Gg-LS7yrjikbw/s800/shedow%20of%20the%20ninja%20two.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "Classic retro arcade shinobi adventure. Navigate trap-laden dungeons and strike through enemy samurai battalions.",
+    badge: "Classic"
+  },
+  {
+    id: "run-ninja-run-2",
+    title: "Run Ninja Run 2",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Runner",
+    rating: 4.8,
+    plays: "1.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBmXZNKfsOKeNjxdidTrXNmeOXoIg9rVscCFky8tcxsnzVtZOGLf6esTR6owIE-QPfuvixBEATQ6fHFZ3kV6X6q6Kp64H1c7ngBop1rvy6QnER2-DB1wiKGi9Vk0eoTw1MhgCDmVso7Dgpsg6iFTSmu8wVnwTtiKmaiw9yRqMMss8IwZfriAcad1djKxQ/s800/heros%20of%20war.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "High-speed parkour action runner. Jump rooftops, slide beneath spikes, upgrade agility skills, and evade pursuit.",
+    badge: "Fast Paced"
+  },
+  {
+    id: "dead-warrior-ninja",
+    title: "Dead Warrior",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Fighting",
+    rating: 4.7,
+    plays: "530K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGwxyFWNnKpvAYxoClpUgVZCgU-ODHBQYRsC8S8xc0U3HerhtQoUgnbkpeygGxJ42z3ZlPeNt07jH0YYHCHao6NsPbE1vZlCM_owpTw3ic8NFA_jaWmOwscr9bDodXnaI2VH57rtS80PcSpyaq6eylWfNjL9yl5_bx1Ew5X68uZv9vbt1btfNKse1dRNw/s800/dwad%20awr.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/deadswitch-3-game.html",
+    embedUrl: "https://www.gameflare.com/embed/deadswitch-3/",
+    description: "Dark martial arts brawler facing cursed undead warriors, supernatural spirits, and demonic warlords across ancient shrines.",
+    badge: "Hardcore"
+  },
+  {
+    id: "run-ninja-run-classic",
+    title: "Run Ninja Run",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Runner",
+    rating: 4.9,
+    plays: "2.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyBDybs7zJ0xkNEGYyPXkw3xwzSNTcBj5dVD0eM17Fye8VZ5qgLbI7PcuzzbGl5IrOUuUnXgSc-pyByZFv3-Z8sv8qd9KGPEBpP_TWOR8AiwHqikFwFLWBzYuN9FrySkS03jS1yxu1Q9jMYs7mk8xbKRSQn1UMxdhB8y9suiKtocQj6_Baah420T0su1o/s800/Run%20Ninja%20Run%202.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/earn-to-die-game.html",
+    embedUrl: "https://www.gameflare.com/embed/earn-to-die/",
+    description: "The original endless ninja parkour phenomenon. Master split-second reflexes across perilous bamboo forests and temple cliffs.",
+    badge: "Legendary"
+  },
+  {
+    id: "ninja-land-quest",
+    title: "Ninja Land",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Adventure",
+    rating: 4.6,
+    plays: "490K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8Fy5udtkSDKXuT6eRcE0Huq5EIW5YUsuvZ1XHbJeWEKnOisyVu7cQQKxAzojQAbllRw46WDYt2cs4F8ipyRzkR_FYp0YOrcGftq49XaRiloJo4Rze0MRPLpmLjQrVzECJrXq_2ftYoXR-3lIGGuHlQKqloROqZRilef52-Abt2LuYLvN10yq8bX57YOs/s800/Dragen%20Warrior.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Colorful platform adventure through mysterious mystical realms. Uncover ancient relics, rescue captured allies, and solve environmental puzzles.",
+    badge: "Adventure"
+  },
+  {
+    id: "dragon-warrior-ninja",
+    title: "Dragon Warrior",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Fighting",
+    rating: 4.7,
+    plays: "710K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVZWeL5qcuYOkAqCR7Mzd5_Q_nit9SRlWq4yYMQbAxtDBsY25xgraOL5a8BY68DsnzcFTqKRN6jNGNL_7nqvB9RiMyLfHkaVtSBOH_IsUJMVf5Ra3sF58ogEHaNLXL9dgX-i_TqO8qp1W2O82m6V6xpXf4akibgfTb8nDKH0znXHKioYsaYdpOyrbtC-M/s800/Ninja%20Land.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/dragen-warrior-game.html",
+    embedUrl: "https://www.gameflare.com/embed/dragon-warrior/",
+    description: "Harness dragon chi strikes, fiery sword slashes, and ancient elemental fury to vanquish an encroaching dark warlord army.",
+    badge: "Mythic"
+  },
+  {
+    id: "ninja-mafia-action",
+    title: "Ninja Mafia",
+    category: "ninja",
+    categoryName: "Ninja Games",
+    genre: "Action",
+    rating: 4.8,
+    plays: "880K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAQB2Y-wL0QnNivmbkuhSqaS05HNbbRWelId9sGkKFwQvm3yshMZQNOqINI0oMIB0g9Nqhc_D2DdOVdNJ0c5UsKAApq3DsQ-BQJVMaYEq46VofP4rikQ2Os5oj93dpo3KhE5x1JXfDU4hlJk6svAk7sDQwafPArHxVk_tDkL_9AB_fTH7DLuk6ZE-a-l0/s800/Ninja%20Mafia.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-mafia-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-mafia-war-2/",
+    description: "Urban underground crime syndicate clash. Combine modern tactical weapons with classic ninja ninjutsu inside modern skyscrapers.",
+    badge: "Urban"
+  },
+
+  // ==========================================
+  // SECTION 3: SNIPER ACTION GAMES (6 Games)
+  // ==========================================
+  {
+    id: "sniper-shot-elite",
+    title: "Sniper Shot",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.9,
+    plays: "1.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisVwvYm675_SxfCPmZC23WOM2wsdcdfdsG5gIKzocCkJWkfaDoEX5weDuqE2HUWhofpbzS4derxMt0e9au8_udAm2ShU-6W5m5S2Bh7IIjdGTDnXNaGQtjhKuCBAQRUHvHq-E3_lcP2EsGSnZbRM7hohzdR_be9510JkrQ3fAy86zAcdEwitan8IWf6OM/s800/snipers.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/sniper-shot-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sniper-shot-bullet-time/",
+    description: "Precision marksman simulator with realistic windage, bullet drop, x-ray kill cam, and high-stakes hostage rescue missions.",
+    badge: "Tactical"
+  },
+  {
+    id: "sniper-battle-combat",
+    title: "Sniper Battle",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.7,
+    plays: "760K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwrXHHO8ynOwBl0Jc7VoLSLZZ7iRoZ5CSEpeLtmL5wtQuUnQkd_ihOrxoPRNCGvZPyth40Oa-fQ5l6h3L6HSJtKJpax9Y9tRzAAvQvOWtvogxHpTbCcQ0Gm1EUq67BdqjybJGfPoxVXXQShkUusZLSPJ8Phb19iI5upNA94EiJ8GdUIIqVdWj4FmXHtso/s800/sniper%20battle.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/sniper-battle-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sniper-battle/",
+    description: "Long-range sniper duels against enemy sharpshooters perched across urban high-rises and military outposts.",
+    badge: "PvP"
+  },
+  {
+    id: "sniper-elite-special-ops",
+    title: "Sniper Elite",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.8,
+    plays: "1.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwpIrE5vGf-K061tP8y_ss8YFojvR7U3CguLVo4kYQvXWUcvJnPYb_QZT6PjRd1HQzPPUcVSJCKlHtbkvTS1HZ648PoO4ufs6FxNQfsOTNt9kGecZ4N1B96spazHMREsTQc005PXFX8Q2IFAtYOmmSh21Xs4iqVEnl5I7uLZu-S0dMh2sEkYAGIdPRtkM/s800/sniper%20shot.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://www.gameflare.com/embed/forest-hunter/",
+    description: "Special forces covert operation. Eliminate high-value targets, sabotage radar dishes, and extract without sounding alarms.",
+    badge: "Ops"
+  },
+  {
+    id: "desert-claw-rising",
+    title: "Desert Claw Rising",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.7,
+    plays: "620K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-JnvxMB66En3xuw_x0T5DeFQfWucthSyzlJ1IxKwtlkD7HevlArZ77OMb4XxbmYKzKktL5ZjvEIgRzFK_LzNur0BposL-5uhwl9zfjR79e7l6ra0NhouQiCLPL1YroqHBnSdGvtUMgMZtki9jyhLbnl51hegylEhupxpK3uIqPpgfh_Ak6mgrBLvSFSg/s800/desert%20claw%20rising.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/desert-claw-rising-game.html",
+    embedUrl: "https://www.gameflare.com/embed/desert-claw-rising/",
+    description: "Hold the military defensive perimeter against unrelenting mutant hordes advancing across scorching desert badlands.",
+    badge: "Survival"
+  },
+  {
+    id: "kogama-sniper-war",
+    title: "Kogama Sniper War",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.6,
+    plays: "910K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd43edzJ-7kszcrBVZDjjSvghWooxUSv_geYdYU9gHpkUCeA7SCdG8Rn5wD8wbJcQlJE6X9WQKWbeI6ZVTFzSgL6oMF7VRvDfL25r7eLwRLzyNj5ShjFLsG6eW-g7IedSS-M49e4jylsII6uGB10MxmezUhSLKMwh2jxxqQ529cfZUQpkQOAbwfHyzoZs/s800/Kogama%20Sniper%20War.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/kogama-snipper-wars-game.html",
+    embedUrl: "https://www.gameflare.com/embed/kogama-sniper-wars/",
+    description: "Vibrant community multiplayer 3D sniper battle arena. Climb towers, pinpoint rivals across the map, and lead your squad.",
+    badge: "Multiplayer"
+  },
+  {
+    id: "zombie-sniping-horror",
+    title: "Zombie Sniping",
+    category: "sniper",
+    categoryName: "Sniper Games",
+    genre: "Shooting",
+    rating: 4.8,
+    plays: "1.6M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigfVbgvGlNAD9b-GecW7iI-ePaNAVqiejTXD3MWxKrM_2gk7Eu184hsgfbnmFRdI4Ei9zd186lC1MRsORNQ_b1s4plxY3X6dciVNBxjo_bW0fLEMa4QZ9qLJJ_BJDC-Gccy_rNen0afXveJR0TizfDj6yfWmQaNxjfQzkoOdwBYKTnWEcYLL-LI1M4-nE/s800/zombie%20sniping.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/zombie-sniping-game.html",
+    embedUrl: "https://www.gameflare.com/embed/zombie-sniping/",
+    description: "Apocalyptic night siege. Perched atop safe-houses, deliver clean headshots to protect civilian survivors fleeing ravenous walkers.",
+    badge: "Zombie"
+  },
+
+  // ==========================================
+  // SECTION 4: FIGHTING ACTION GAMES (9 Games)
+  // ==========================================
+  {
+    id: "boxing-fight-championship",
+    title: "Boxing Fight Champion",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.8,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5WhniV6KW_uYgMxyOj8fmgvF7KyE2euFmfojmDqQDMTk1D-aSztbiFI1dSPk5tPOgfDFJPsOzprPoAd_5Zf771tlEOeweaU-4KTh7a7-olYrz4MAEdYOkPM6gOZaeG8LX0_AKVXpaf6VAZ7Lrq9EiAQzpcEPeEWJsAIthehTy-0spQipRC8Oe5PZLk30/s800/race%20servival.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/boxing-random/",
+    description: "Step into the squared circle! Time your jabs, slip heavy counter-punches, and deliver knockout blows to capture the heavyweight belt.",
+    badge: "Bout"
+  },
+  {
+    id: "street-fighter-arcade",
+    title: "Street Fighter Arcade",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.9,
+    plays: "2.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8fhA6GFJEgSBpsuBUSvTWzBbY1vWqKWuHHUVYNbxYKwl0t8JFhTMTRpp1dDMN33MeJXAFdI5JguqBnOAy6yZgGLzJCPLj4Opia81AgBR0NiM0rkscq4T5OcRdK5qcdFYGfbwzL_EI7kGUNWkNerM9Hh-r7LvQzKYjkazP3B5UdhcteTQP-s1hGbHQApA/s800/combat%20online%20ga.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-mafia-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-mafia-war-2/",
+    description: "Classic coin-op style 2D competitive fighting. Chain devastating special combos, fireballs, and hurricane kicks against global martial artists.",
+    badge: "Arcade"
+  },
+  {
+    id: "wrestling-champions",
+    title: "Wrestling Champions",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.7,
+    plays: "890K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeWm6eSDhFevGaCzLcKAGV2EgruGqAxLEclqWbYNR8Q3LL9S80_Q3Ik5CRmRFwjEKMq2zldzyWc8p9fzXTUyYO3e_YqGm7Pd8GPdyr-X7hIeKZsvM3irQxZEUXuro7H-881BOUfmV7Xe8BXW2BSo0FNs4nrDYsbgL0o_haSzT4WyeXdE1kJkbYKgcdRCM/s800/grry%20mod.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/3-foot-ninja-game.html",
+    embedUrl: "https://www.gameflare.com/embed/3-foot-ninja/",
+    description: "Pro-wrestling mania featuring body slams, suplexes, top-rope splashes, ladder matches, and explosive royal rumble tournaments.",
+    badge: "Brawl"
+  },
+  {
+    id: "martial-arts-kungfu",
+    title: "Martial Arts Master",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.8,
+    plays: "970K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigx4D1V4a79bDrBXn7YbcWvCR6jj4oWupgk6j8U8uKbJTAyf5Y0fJyAhp3z1rLMi9f4Hb4RBQAEDfMtA8SBfuL-cnrcIX-dJ7IZs8lABVrhAF5fFtkssNoE5Lwnn_zHNGy9fUORccchp9S90ZswZ4nffBtk8vcT7-nIUV2zRuiuAkUOdADs7Vk-4gHAeI/s800/battle%20royal.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/dragen-warrior-game.html",
+    embedUrl: "https://www.gameflare.com/embed/dragon-warrior/",
+    description: "Traditional Shaolin kung fu and Wing Chun fighting mechanics. Parrying, rapid-fire strikes, and master-level dojo duels.",
+    badge: "Dojo"
+  },
+  {
+    id: "sword-fighter-arena",
+    title: "Sword Fighter Clash",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.7,
+    plays: "750K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPu_iUlMat1BCQYKPknR_zyW_5pUSCK3YvPABLNSfrGpmoB92lm0RONa53ytmOyiOw726m_Cheu8aDKTe0WL93ELSbebDr0Jcdb-ISm4AqlglNLxJH-Hw7bRSjVm0pg7Ott9usFtTvr62Qbe4Xv_EM18PYBCnJmghpiUvFtfq3u0DkLlcqXjsTwzV5jtI/s800/cartoon%20tanks.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/shadow-of-ninja-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/shadow-of-the-ninja-2/",
+    description: "Medieval knight chivalric fencing and broadsword combat. Shield blocks, directional parries, and armor-cracking strikes.",
+    badge: "Medieval"
+  },
+  {
+    id: "gladiator-colosseum",
+    title: "Gladiator Arena",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.8,
+    plays: "1.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQdhHwvZFuvebUmX-oY1gDtn4si11AWamdvKTkWzWXjclpZDxZf4F5hE4wTSkZlykXGHFC6kM47NTWxLHdXsEsI6cwK6r62eWIlwwXVzLHWNNdvomIo46AQSXixsWa0sp3TacCVWrN9pZw8E3FQhuSIOM4-G9yBzSDLadLtuQSXLMIRdFpTgchll69A0U/s800/Soccar%20Car.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Blood and sand in ancient Rome! Fight ferocious beasts and champion gladiators for glory, freedom, and the Emperor's favor.",
+    badge: "Colosseum"
+  },
+  {
+    id: "superhero-city-fight",
+    title: "Superhero Clash",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.9,
+    plays: "1.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqBy_vW1DI1YGgTdOT7GJJF-zu2Ug4G2Vq9UANtMWxtlxBeplZfs4Pfu8gzbtJY1b3qLnIXEaMnGx2ZerVQlBf5USn1FDuL2Xq6U5hG7eud-T3xiiGriJW0Lq_Bnzbh44IzNICgOauxas25Z3aRAh-oaQZ6zp13qaSi7GU8YoTZjN3p9GNP5m_mLiXBiI/s800/freezoo.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/whoes-dies-last-game.html",
+    embedUrl: "https://www.gameflare.com/embed/who-dies-last/",
+    description: "Cosmic superpowers collide! Laser vision, superhuman strength, telekinesis, and supersonic flight in fully destructible cities.",
+    badge: "Super"
+  },
+  {
+    id: "monster-battle-arena",
+    title: "Monster Battle Titan",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.7,
+    plays: "640K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM6q6AeoiEdL0084vff69IUWPjxUb_dEcbHFhJ4Lfd5wznlVLkyVWT-91JZ-44kuFlw478c7gvzPfeZAEtdRassFSqNTesXoLJ6cSG-XXnVWQfdVIhauNw8mbHXhaSUVnjrTDGwcvG9o6BUlQT334uTsogn5hzFEUHe_P77GCHo55TeOagSH7kdfosjbA/s800/good%20game%20empire.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/evo-game.html",
+    embedUrl: "https://www.gameflare.com/embed/evo/",
+    description: "Giant Kaiju monsters clash! Smash towering skyscrapers, breathe atomic fire, and claim dominance as king of the prehistoric titans.",
+    badge: "Kaiju"
+  },
+  {
+    id: "karate-master-tournament",
+    title: "Karate Master Pro",
+    category: "fighting",
+    categoryName: "Fighting Games",
+    genre: "Fighting",
+    rating: 4.8,
+    plays: "810K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikkpfT1uttEVrFimrGq7_wncP_4SKiVE0hE7rt2OwI4GlLwKdV2r8mFPv1C5u8AvSqA0CnAmrJ8OpODpBgU3i1KJeXy4Uf3NHtENY0AgLNzgXcI2RpnuH00IZlojZnxMryPlGb2GMWTyZ3HI2tCjGTJan0KTU1GQSTthkH2ITAnidQkM7MVWRr9ovSCZk/s800/cartoon%20strike.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "Rise from white belt to grandmaster black belt through rigorous kumite sparring, board breaking, and championship tournaments.",
+    badge: "Belts"
+  },
+
+  // ==========================================
+  // SECTION 5: RACING GAMES (6 Games)
+  // ==========================================
+  {
+    id: "car-racing-turbo",
+    title: "Hyper Car Racing",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.8,
+    plays: "1.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5WhniV6KW_uYgMxyOj8fmgvF7KyE2euFmfojmDqQDMTk1D-aSztbiFI1dSPk5tPOgfDFJPsOzprPoAd_5Zf771tlEOeweaU-4KTh7a7-olYrz4MAEdYOkPM6gOZaeG8LX0_AKVXpaf6VAZ7Lrq9EiAQzpcEPeEWJsAIthehTy-0spQipRC8Oe5PZLk30/s800/race%20servival.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Full-throttle supercar racing featuring nitro boosts, realistic asphalt physics, neon city tracks, and customized engine tuning.",
+    badge: "Speed"
+  },
+  {
+    id: "moto-racing-superbike",
+    title: "Moto Superbike GP",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.9,
+    plays: "1.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQdhHwvZFuvebUmX-oY1gDtn4si11AWamdvKTkWzWXjclpZDxZf4F5hE4wTSkZlykXGHFC6kM47NTWxLHdXsEsI6cwK6r62eWIlwwXVzLHWNNdvomIo46AQSXixsWa0sp3TacCVWrN9pZw8E3FQhuSIOM4-G9yBzSDLadLtuQSXLMIRdFpTgchll69A0U/s800/Soccar%20Car.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/earn-to-die-game.html",
+    embedUrl: "https://www.gameflare.com/embed/earn-to-die/",
+    description: "Lean deep into tight hairpins at 200 MPH. Realistic motorcycle physics, wet weather conditions, and world championship circuits.",
+    badge: "Nitro"
+  },
+  {
+    id: "drift-racing-tokyo",
+    title: "Tokyo Drift Fever",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.8,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigx4D1V4a79bDrBXn7YbcWvCR6jj4oWupgk6j8U8uKbJTAyf5Y0fJyAhp3z1rLMi9f4Hb4RBQAEDfMtA8SBfuL-cnrcIX-dJ7IZs8lABVrhAF5fFtkssNoE5Lwnn_zHNGy9fUORccchp9S90ZswZ4nffBtk8vcT7-nIUV2zRuiuAkUOdADs7Vk-4gHAeI/s800/battle%20royal.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Master tire smoke, counter-steering, and tandem clipping points across winding mountain passes and neon docks.",
+    badge: "Drift"
+  },
+  {
+    id: "monster-truck-arena",
+    title: "Monster Truck Mayhem",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.7,
+    plays: "820K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPu_iUlMat1BCQYKPknR_zyW_5pUSCK3YvPABLNSfrGpmoB92lm0RONa53ytmOyiOw726m_Cheu8aDKTe0WL93ELSbebDr0Jcdb-ISm4AqlglNLxJH-Hw7bRSjVm0pg7Ott9usFtTvr62Qbe4Xv_EM18PYBCnJmghpiUvFtfq3u0DkLlcqXjsTwzV5jtI/s800/cartoon%20tanks.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/earn-to-die-game.html",
+    embedUrl: "https://www.gameflare.com/embed/earn-to-die/",
+    description: "Massive tires, roaring V8 engines! Crush scrap cars, launch over mega ramps, and perform wild backflips.",
+    badge: "Monster"
+  },
+  {
+    id: "boat-racing-hydro",
+    title: "Hydrofoil Speedboat",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.6,
+    plays: "590K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8fhA6GFJEgSBpsuBUSvTWzBbY1vWqKWuHHUVYNbxYKwl0t8JFhTMTRpp1dDMN33MeJXAFdI5JguqBnOAy6yZgGLzJCPLj4Opia81AgBR0NiM0rkscq4T5OcRdK5qcdFYGfbwzL_EI7kGUNWkNerM9Hh-r7LvQzKYjkazP3B5UdhcteTQP-s1hGbHQApA/s800/combat%20online%20ga.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Ride turbulent ocean waves, cut through tropical archipelagos, and boost past competitor speedboats at breakneck water velocity.",
+    badge: "Hydro"
+  },
+  {
+    id: "downhill-bike-racing",
+    title: "Downhill Extreme Bike",
+    category: "racing",
+    categoryName: "Racing Games",
+    genre: "Racing",
+    rating: 4.8,
+    plays: "940K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM6q6AeoiEdL0084vff69IUWPjxUb_dEcbHFhJ4Lfd5wznlVLkyVWT-91JZ-44kuFlw478c7gvzPfeZAEtdRassFSqNTesXoLJ6cSG-XXnVWQfdVIhauNw8mbHXhaSUVnjrTDGwcvG9o6BUlQT334uTsogn5hzFEUHe_P77GCHo55TeOagSH7kdfosjbA/s800/good%20game%20empire.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/earn-to-die-game.html",
+    embedUrl: "https://www.gameflare.com/embed/earn-to-die/",
+    description: "Extreme mountain biking down sheer cliff trails, performing suicide whips, barspins, and nailing high-speed landings.",
+    badge: "Extreme"
+  },
+
+  // ==========================================
+  // SECTION 6: IO GAMES (6 Games)
+  // ==========================================
+  {
+    id: "agario-multiplayer",
+    title: "Agar.io Classic",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.9,
+    plays: "4.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisVwvYm675_SxfCPmZC23WOM2wsdcdfdsG5gIKzocCkJWkfaDoEX5weDuqE2HUWhofpbzS4derxMt0e9au8_udAm2ShU-6W5m5S2Bh7IIjdGTDnXNaGQtjhKuCBAQRUHvHq-E3_lcP2EsGSnZbRM7hohzdR_be9510JkrQ3fAy86zAcdEwitan8IWf6OM/s800/snipers.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/combat-online/",
+    description: "The global phenomenon! Eat microscopic pellets, swallow smaller players, split your mass tactically, and dominate the leaderboard.",
+    badge: "Viral"
+  },
+  {
+    id: "slitherio-snake",
+    title: "Slither.io World",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.9,
+    plays: "5.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwrXHHO8ynOwBl0Jc7VoLSLZZ7iRoZ5CSEpeLtmL5wtQuUnQkd_ihOrxoPRNCGvZPyth40Oa-fQ5l6h3L6HSJtKJpax9Y9tRzAAvQvOWtvogxHpTbCcQ0Gm1EUq67BdqjybJGfPoxVXXQShkUusZLSPJ8Phb19iI5upNA94EiJ8GdUIIqVdWj4FmXHtso/s800/sniper%20battle.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Slither, boost, and trap giant opponent serpents. Consume luminous light orbs and grow into an unstoppable leviathan snake.",
+    badge: "Classic"
+  },
+  {
+    id: "paperio-territory",
+    title: "Paper.io 3D",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.7,
+    plays: "2.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwpIrE5vGf-K061tP8y_ss8YFojvR7U3CguLVo4kYQvXWUcvJnPYb_QZT6PjRd1HQzPPUcVSJCKlHtbkvTS1HZ648PoO4ufs6FxNQfsOTNt9kGecZ4N1B96spazHMREsTQc005PXFX8Q2IFAtYOmmSh21Xs4iqVEnl5I7uLZu-S0dMh2sEkYAGIdPRtkM/s800/sniper%20shot.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Conquer territory block by block! Draw loops to paint the arena in your color, but watch your tail before an opponent cuts your path.",
+    badge: "Tactics"
+  },
+  {
+    id: "diepio-tank-evolution",
+    title: "Diep.io Evolution",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.8,
+    plays: "3.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-JnvxMB66En3xuw_x0T5DeFQfWucthSyzlJ1IxKwtlkD7HevlArZ77OMb4XxbmYKzKktL5ZjvEIgRzFK_LzNur0BposL-5uhwl9zfjR79e7l6ra0NhouQiCLPL1YroqHBnSdGvtUMgMZtki9jyhLbnl51hegylEhupxpK3uIqPpgfh_Ak6mgrBLvSFSg/s800/desert%20claw%20rising.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/evo-game.html",
+    embedUrl: "https://www.gameflare.com/embed/evo/",
+    description: "Destroy polygons, level up your chassis, and evolve into specialized sniper, machine gunner, or drone commander tanks.",
+    badge: "Tanks"
+  },
+  {
+    id: "zombsio-survival-base",
+    title: "Zombs.io Base Defense",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.8,
+    plays: "1.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigfVbgvGlNAD9b-GecW7iI-ePaNAVqiejTXD3MWxKrM_2gk7Eu184hsgfbnmFRdI4Ei9zd186lC1MRsORNQ_b1s4plxY3X6dciVNBxjo_bW0fLEMa4QZ9qLJJ_BJDC-Gccy_rNen0afXveJR0TizfDj6yfWmQaNxjfQzkoOdwBYKTnWEcYLL-LI1M4-nE/s800/zombie%20sniping.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/zombie-sniping-game.html",
+    embedUrl: "https://www.gameflare.com/embed/zombie-sniping/",
+    description: "Harvest wood and gold by day, build defensive towers, and survive increasingly ferocious waves of nighttime zombie raids.",
+    badge: "Defense"
+  },
+  {
+    id: "holeio-city-eater",
+    title: "Hole.io Megacity",
+    category: "io",
+    categoryName: "IO Games",
+    genre: "IO Game",
+    rating: 4.9,
+    plays: "3.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8Fy5udtkSDKXuT6eRcE0Huq5EIW5YUsuvZ1XHbJeWEKnOisyVu7cQQKxAzojQAbllRw46WDYt2cs4F8ipyRzkR_FYp0YOrcGftq49XaRiloJo4Rze0MRPLpmLjQrVzECJrXq_2ftYoXR-3lIGGuHlQKqloROqZRilef52-Abt2LuYLvN10yq8bX57YOs/s800/Dragen%20Warrior.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/whoes-dies-last-game.html",
+    embedUrl: "https://www.gameflare.com/embed/who-dies-last/",
+    description: "Control a ravenous black hole roaming a sprawling metropolis. Swallow street lamps, sports cars, and entire skyscrapers in minutes.",
+    badge: "Destruction"
+  },
+
+  // ==========================================
+  // SECTION 7: PUZZLE GAMES (6 Games)
+  // ==========================================
+  {
+    id: "puzzle-block-master",
+    title: "Block Puzzle Master",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.8,
+    plays: "1.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP5kafWdplQPthn14_sV9bNl6NrSZCE15pGusGj3S66LjuJc8bDoqtdr1qYSQzCuCe6nwxsytBr2q6ouyYwwbj02qRrOh_tNBYiPy12PkxQaHdNwc3wSXUP_Ur02Aqy7nXYncTt2NtFWL6U5d9k81C1EV8khucOctG0s1GTxPq7zXaMUFMV60g5NpCvCA/s800/3FOOT%20NINIJA.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Fit colored tetromino wooden blocks into the 10x10 grid, complete clean lines, and activate cascading score multipliers.",
+    badge: "Brain"
+  },
+  {
+    id: "puzzle-bubble-shooter",
+    title: "Bubble Shooter Galaxy",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.9,
+    plays: "2.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9YrTlzi61rX1ukEeFXOMgNolPLL_vMRyEh4wduV_I4b3XmunSk-SY3KOd-sBwlCjiemI_lnTdbEsC4LBm9GGhYHYKIvtK1-z2jXUxzA-3UZTlZb_ZYX2yBhN5zyHSOfDV8319KulYG48DTZ19qkDQi8vqiQEL9Aw5uu0NVXLQ1mXB26w6HvKZSzi948/s800/stickey.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Aim the bubble cannon, match 3 identical vibrant orbs, bounce shots off sidewalls, and pop the entire ceiling cluster.",
+    badge: "Match 3"
+  },
+  {
+    id: "puzzle-escape-room",
+    title: "Mystery Escape Room",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.7,
+    plays: "730K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5GKGhoMecRvQr9pHFIJX0Vj6zeSB31lOdnwHdDqIKf9rjeqmPUGYpEYRK01-tJT6Gpx-rgoLNcOGf45KAqwgcpTMaHhUVwhFYYFjpuh48z774sPMdCauzeOpOvtr6T1GfagJWaCkuenOHIgefnjw01pwICJDGh-o36dnDoeNHnN_Tx0Gg-LS7yrjikbw/s800/shedow%20of%20the%20ninja%20two.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/desert-claw-rising-game.html",
+    embedUrl: "https://www.gameflare.com/embed/desert-claw-rising/",
+    description: "Inspect antique cabinets, decode encrypted cipher locks, find hidden keys, and solve logic enigmas to escape in time.",
+    badge: "Mystery"
+  },
+  {
+    id: "puzzle-word-genius",
+    title: "Word Search Genius",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.8,
+    plays: "910K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBmXZNKfsOKeNjxdidTrXNmeOXoIg9rVscCFky8tcxsnzVtZOGLf6esTR6owIE-QPfuvixBEATQ6fHFZ3kV6X6q6Kp64H1c7ngBop1rvy6QnER2-DB1wiKGi9Vk0eoTw1MhgCDmVso7Dgpsg6iFTSmu8wVnwTtiKmaiw9yRqMMss8IwZfriAcad1djKxQ/s800/heros%20of%20war.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Expand your vocabulary across thousands of cross-grid word finds, anagram scrambles, and timed anagram rounds.",
+    badge: "Words"
+  },
+  {
+    id: "puzzle-2048-fusion",
+    title: "2048 Number Fusion",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.9,
+    plays: "3.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGwxyFWNnKpvAYxoClpUgVZCgU-ODHBQYRsC8S8xc0U3HerhtQoUgnbkpeygGxJ42z3ZlPeNt07jH0YYHCHao6NsPbE1vZlCM_owpTw3ic8NFA_jaWmOwscr9bDodXnaI2VH57rtS80PcSpyaq6eylWfNjL9yl5_bx1Ew5X68uZv9vbt1btfNKse1dRNw/s800/dwad%20awr.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Swipe to slide tiles, merge matching numbers (2 -> 4 -> 8 -> 1024 -> 2048), and climb toward impossible record high-scores.",
+    badge: "Logic"
+  },
+  {
+    id: "puzzle-cut-the-rope",
+    title: "Physics Rope Puzzle",
+    category: "puzzle",
+    categoryName: "Puzzle Games",
+    genre: "Puzzle",
+    rating: 4.8,
+    plays: "1.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyBDybs7zJ0xkNEGYyPXkw3xwzSNTcBj5dVD0eM17Fye8VZ5qgLbI7PcuzzbGl5IrOUuUnXgSc-pyByZFv3-Z8sv8qd9KGPEBpP_TWOR8AiwHqikFwFLWBzYuN9FrySkS03jS1yxu1Q9jMYs7mk8xbKRSQn1UMxdhB8y9suiKtocQj6_Baah420T0su1o/s800/Run%20Ninja%20Run%202.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "Slice ropes with pinpoint timing, utilize air cushions and anti-gravity bubbles, and feed the hungry creature his treats.",
+    badge: "Physics"
+  },
+
+  // ==========================================
+  // SECTION 8: FUNNY GAMES (6 Games)
+  // ==========================================
+  {
+    id: "funny-troll-quest",
+    title: "Trollface Quest Adventures",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.8,
+    plays: "2.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVZWeL5qcuYOkAqCR7Mzd5_Q_nit9SRlWq4yYMQbAxtDBsY25xgraOL5a8BY68DsnzcFTqKRN6jNGNL_7nqvB9RiMyLfHkaVtSBOH_IsUJMVf5Ra3sF58ogEHaNLXL9dgX-i_TqO8qp1W2O82m6V6xpXf4akibgfTb8nDKH0znXHKioYsaYdpOyrbtC-M/s800/Ninja%20Land.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/whoes-dies-last-game.html",
+    embedUrl: "https://www.gameflare.com/embed/who-dies-last/",
+    description: "Absurd point-and-click comedy where normal logic fails. Outsmart outrageous cartoon pranks and laugh through unexpected twists.",
+    badge: "Comedy"
+  },
+  {
+    id: "funny-silly-ragdoll",
+    title: "Silly Ragdoll Sandbox",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.7,
+    plays: "950K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAQB2Y-wL0QnNivmbkuhSqaS05HNbbRWelId9sGkKFwQvm3yshMZQNOqINI0oMIB0g9Nqhc_D2DdOVdNJ0c5UsKAApq3DsQ-BQJVMaYEq46VofP4rikQ2Os5oj93dpo3KhE5x1JXfDU4hlJk6svAk7sDQwafPArHxVk_tDkL_9AB_fTH7DLuk6ZE-a-l0/s800/Ninja%20Mafia.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/garrys-mod-game.html",
+    embedUrl: "https://www.gameflare.com/embed/garry-s-mod/",
+    description: "Launch floppy physics ragdoll characters down gigantic flights of stairs, through bouncy pinball trampolines, and across fan blades.",
+    badge: "Ragdoll"
+  },
+  {
+    id: "funny-prank-master",
+    title: "School Prank Master 3D",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.6,
+    plays: "880K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisVwvYm675_SxfCPmZC23WOM2wsdcdfdsG5gIKzocCkJWkfaDoEX5weDuqE2HUWhofpbzS4derxMt0e9au8_udAm2ShU-6W5m5S2Bh7IIjdGTDnXNaGQtjhKuCBAQRUHvHq-E3_lcP2EsGSnZbRM7hohzdR_be9510JkrQ3fAy86zAcdEwitan8IWf6OM/s800/snipers.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/whoes-dies-last-game.html",
+    embedUrl: "https://www.gameflare.com/embed/who-dies-last/",
+    description: "Set up hilarious slapstick booby traps without getting caught by the grumpy teacher or strict principal.",
+    badge: "Pranks"
+  },
+  {
+    id: "funny-duck-life",
+    title: "Duck Life: Space Race",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.9,
+    plays: "3.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwrXHHO8ynOwBl0Jc7VoLSLZZ7iRoZ5CSEpeLtmL5wtQuUnQkd_ihOrxoPRNCGvZPyth40Oa-fQ5l6h3L6HSJtKJpax9Y9tRzAAvQvOWtvogxHpTbCcQ0Gm1EUq67BdqjybJGfPoxVXXQShkUusZLSPJ8Phb19iI5upNA94EiJ8GdUIIqVdWj4FmXHtso/s800/sniper%20battle.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Train an ordinary duckling into an interplanetary racing legend through swimming drills, flying minigames, and hilarious cosmic hats.",
+    badge: "Cult Classic"
+  },
+  {
+    id: "funny-cat-simulator",
+    title: "Naughty Cat Simulator",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.8,
+    plays: "1.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwpIrE5vGf-K061tP8y_ss8YFojvR7U3CguLVo4kYQvXWUcvJnPYb_QZT6PjRd1HQzPPUcVSJCKlHtbkvTS1HZ648PoO4ufs6FxNQfsOTNt9kGecZ4N1B96spazHMREsTQc005PXFX8Q2IFAtYOmmSh21Xs4iqVEnl5I7uLZu-S0dMh2sEkYAGIdPRtkM/s800/sniper%20shot.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/evo-game.html",
+    embedUrl: "https://www.gameflare.com/embed/evo/",
+    description: "Experience the world through a mischievous feline's paws! Knock mugs off counters, unravel toilet rolls, and cause pure household chaos.",
+    badge: "Chaos"
+  },
+  {
+    id: "funny-bad-ice-cream",
+    title: "Bad Ice-Cream Retro",
+    category: "funny",
+    categoryName: "Funny Games",
+    genre: "Funny",
+    rating: 4.8,
+    plays: "1.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-JnvxMB66En3xuw_x0T5DeFQfWucthSyzlJ1IxKwtlkD7HevlArZ77OMb4XxbmYKzKktL5ZjvEIgRzFK_LzNur0BposL-5uhwl9zfjR79e7l6ra0NhouQiCLPL1YroqHBnSdGvtUMgMZtki9jyhLbnl51hegylEhupxpK3uIqPpgfh_Ak6mgrBLvSFSg/s800/desert%20claw%20rising.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "Play as a frosty treat on a fruit frenzy spree! Blow icy maze walls, freeze wandering monsters, and gather tasty cherries.",
+    badge: "2 Player"
+  },
+
+  // ==========================================
+  // SECTION 9: SHOOTING GAMES (6 Games)
+  // ==========================================
+  {
+    id: "shooting-gun-mayhem",
+    title: "Gun Mayhem 2: More Mayhem",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.9,
+    plays: "3.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikkpfT1uttEVrFimrGq7_wncP_4SKiVE0hE7rt2OwI4GlLwKdV2r8mFPv1C5u8AvSqA0CnAmrJ8OpODpBgU3i1KJeXy4Uf3NHtENY0AgLNzgXcI2RpnuH00IZlojZnxMryPlGb2GMWTyZ3HI2tCjGTJan0KTU1GQSTthkH2ITAnidQkM7MVWRr9ovSCZk/s800/cartoon%20strike.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/deadswitch-3-game.html",
+    embedUrl: "https://www.gameflare.com/embed/deadswitch-3/",
+    description: "The crown jewel of 2D arena platform shooters! Blast rival bots or friends off floating ledges using shotguns, lasers, and TNT.",
+    badge: "Legendary"
+  },
+  {
+    id: "shooting-raze-apocalypse",
+    title: "Raze 3 Sci-Fi Combat",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.8,
+    plays: "1.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8fhA6GFJEgSBpsuBUSvTWzBbY1vWqKWuHHUVYNbxYKwl0t8JFhTMTRpp1dDMN33MeJXAFdI5JguqBnOAy6yZgGLzJCPLj4Opia81AgBR0NiM0rkscq4T5OcRdK5qcdFYGfbwzL_EI7kGUNWkNerM9Hh-r7LvQzKYjkazP3B5UdhcteTQP-s1hGbHQApA/s800/combat%20online%20ga.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/combat-online/",
+    description: "Earth is under siege by aliens and zombies. Equip futuristic plasma weaponry, katana blades, and power armor across 50 intense campaign stages.",
+    badge: "Sci-Fi"
+  },
+  {
+    id: "shooting-strike-force-heroes",
+    title: "Strike Force Heroes",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.9,
+    plays: "2.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigx4D1V4a79bDrBXn7YbcWvCR6jj4oWupgk6j8U8uKbJTAyf5Y0fJyAhp3z1rLMi9f4Hb4RBQAEDfMtA8SBfuL-cnrcIX-dJ7IZs8lABVrhAF5fFtkssNoE5Lwnn_zHNGy9fUORccchp9S90ZswZ4nffBtk8vcT7-nIUV2zRuiuAkUOdADs7Vk-4gHAeI/s800/battle%20royal.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/deadswitch-3-game.html",
+    embedUrl: "https://www.gameflare.com/embed/deadswitch-3/",
+    description: "Deep military shooter RPG. Unlock 4 classes (Medic, Assassin, Commando, Tank), hundreds of weapons, weapon attachments, and killstreaks.",
+    badge: "Class Shooter"
+  },
+  {
+    id: "shooting-zombie-survival-3d",
+    title: "Dead Defense 3D",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.7,
+    plays: "870K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigfVbgvGlNAD9b-GecW7iI-ePaNAVqiejTXD3MWxKrM_2gk7Eu184hsgfbnmFRdI4Ei9zd186lC1MRsORNQ_b1s4plxY3X6dciVNBxjo_bW0fLEMa4QZ9qLJJ_BJDC-Gccy_rNen0afXveJR0TizfDj6yfWmQaNxjfQzkoOdwBYKTnWEcYLL-LI1M4-nE/s800/zombie%20sniping.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/zombie-sniping-game.html",
+    embedUrl: "https://www.gameflare.com/embed/zombie-sniping/",
+    description: "Defend the subterranean fallout bunker against mutated beasts with mini-guns, automatic sentries, flamethrowers, and tesla traps.",
+    badge: "Defense"
+  },
+  {
+    id: "shooting-space-invaders-modern",
+    title: "Galactic Starfighter",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.8,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPu_iUlMat1BCQYKPknR_zyW_5pUSCK3YvPABLNSfrGpmoB92lm0RONa53ytmOyiOw726m_Cheu8aDKTe0WL93ELSbebDr0Jcdb-ISm4AqlglNLxJH-Hw7bRSjVm0pg7Ott9usFtTvr62Qbe4Xv_EM18PYBCnJmghpiUvFtfq3u0DkLlcqXjsTwzV5jtI/s800/cartoon%20tanks.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/kogama-snipper-wars-game.html",
+    embedUrl: "https://www.gameflare.com/embed/kogama-sniper-wars/",
+    description: "Top-down vertical bullet hell arcade shoot-em-up. Dodge thousands of enemy laser barrages and take down behemoth alien motherships.",
+    badge: "Retro"
+  },
+  {
+    id: "shooting-wild-west-gunslinger",
+    title: "Wild West Gunslinger",
+    category: "shooting2",
+    categoryName: "Shooting Games",
+    genre: "Shooting",
+    rating: 4.7,
+    plays: "760K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5WhniV6KW_uYgMxyOj8fmgvF7KyE2euFmfojmDqQDMTk1D-aSztbiFI1dSPk5tPOgfDFJPsOzprPoAd_5Zf771tlEOeweaU-4KTh7a7-olYrz4MAEdYOkPM6gOZaeG8LX0_AKVXpaf6VAZ7Lrq9EiAQzpcEPeEWJsAIthehTy-0spQipRC8Oe5PZLk30/s800/race%20servival.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/sniper-shot-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sniper-shot-bullet-time/",
+    description: "High-noon quick-draw revolver showdowns. Wait for the bell, pull your six-shooter in milliseconds, and become the deadliest outlaw.",
+    badge: "Western"
+  },
+
+  // ==========================================
+  // SECTION 10: ADVENTURE GAMES (6 Games)
+  // ==========================================
+  {
+    id: "adventure-fireboy-watergirl",
+    title: "Fireboy & Watergirl: Forest Temple",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.9,
+    plays: "6.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8Fy5udtkSDKXuT6eRcE0Huq5EIW5YUsuvZ1XHbJeWEKnOisyVu7cQQKxAzojQAbllRw46WDYt2cs4F8ipyRzkR_FYp0YOrcGftq49XaRiloJo4Rze0MRPLpmLjQrVzECJrXq_2ftYoXR-3lIGGuHlQKqloROqZRilef52-Abt2LuYLvN10yq8bX57YOs/s800/Dragen%20Warrior.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "The quintessential cooperative adventure! Guide elemental heroes through labyrinthine ancient temples, pull levers, and gather jewels.",
+    badge: "Must Play"
+  },
+  {
+    id: "adventure-sword-and-souls",
+    title: "Swords and Souls Arena",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.9,
+    plays: "2.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVZWeL5qcuYOkAqCR7Mzd5_Q_nit9SRlWq4yYMQbAxtDBsY25xgraOL5a8BY68DsnzcFTqKRN6jNGNL_7nqvB9RiMyLfHkaVtSBOH_IsUJMVf5Ra3sF58ogEHaNLXL9dgX-i_TqO8qp1W2O82m6V6xpXf4akibgfTb8nDKH0znXHKioYsaYdpOyrbtC-M/s800/Ninja%20Land.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/3-foot-ninja-game.html",
+    embedUrl: "https://www.gameflare.com/embed/3-foot-ninja/",
+    description: "Train your dummy in mini-games to boost attack, defense, and agility, then embark on an expansive hero's arena quest.",
+    badge: "RPG"
+  },
+  {
+    id: "adventure-castaway-island",
+    title: "Castaway Island Survival",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.7,
+    plays: "890K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQdhHwvZFuvebUmX-oY1gDtn4si11AWamdvKTkWzWXjclpZDxZf4F5hE4wTSkZlykXGHFC6kM47NTWxLHdXsEsI6cwK6r62eWIlwwXVzLHWNNdvomIo46AQSXixsWa0sp3TacCVWrN9pZw8E3FQhuSIOM4-G9yBzSDLadLtuQSXLMIRdFpTgchll69A0U/s800/Soccar%20Car.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Stranded on an uncharted archipelago. Craft primitive tools, build beachfront shelters, hunt wild boars, and unravel mystic runes.",
+    badge: "Survival"
+  },
+  {
+    id: "adventure-pixel-dungeon",
+    title: "Pixel Rogue Dungeon",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.8,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqBy_vW1DI1YGgTdOT7GJJF-zu2Ug4G2Vq9UANtMWxtlxBeplZfs4Pfu8gzbtJY1b3qLnIXEaMnGx2ZerVQlBf5USn1FDuL2Xq6U5hG7eud-T3xiiGriJW0Lq_Bnzbh44IzNICgOauxas25Z3aRAh-oaQZ6zp13qaSi7GU8YoTZjN3p9GNP5m_mLiXBiI/s800/freezoo.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/shadow-of-ninja-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/shadow-of-the-ninja-2/",
+    description: "Procedurally generated turn-based roguelike RPG with permadeath, hundreds of magic wands, enchanted armor, and lethal traps.",
+    badge: "Roguelike"
+  },
+  {
+    id: "adventure-temple-quest-3d",
+    title: "Tomb Runner 3D",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.8,
+    plays: "3.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM6q6AeoiEdL0084vff69IUWPjxUb_dEcbHFhJ4Lfd5wznlVLkyVWT-91JZ-44kuFlw478c7gvzPfeZAEtdRassFSqNTesXoLJ6cSG-XXnVWQfdVIhauNw8mbHXhaSUVnjrTDGwcvG9o6BUlQT334uTsogn5hzFEUHe_P77GCHo55TeOagSH7kdfosjbA/s800/good%20game%20empire.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Sprint along precarious ancient stone bridges, slide under roaring fire-breathing statues, and escape the ancient demon monkey.",
+    badge: "Runner"
+  },
+  {
+    id: "adventure-legend-of-heroes",
+    title: "Knight's Tale RPG",
+    category: "adventure",
+    categoryName: "Adventure Games",
+    genre: "Adventure",
+    rating: 4.7,
+    plays: "940K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeWm6eSDhFevGaCzLcKAGV2EgruGqAxLEclqWbYNR8Q3LL9S80_Q3Ik5CRmRFwjEKMq2zldzyWc8p9fzXTUyYO3e_YqGm7Pd8GPdyr-X7hIeKZsvM3irQxZEUXuro7H-881BOUfmV7Xe8BXW2BSo0FNs4nrDYsbgL0o_haSzT4WyeXdE1kJkbYKgcdRCM/s800/grry%20mod.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Embark on an epic fantasy kingdom quest. Slay dragons, cleanse cursed forests, and recover the King's sacred crystal blade.",
+    badge: "Fantasy"
+  },
+
+  // ==========================================
+  // SECTION 11: SPORTS GAMES (6 Games)
+  // ==========================================
+  {
+    id: "sports-penalty-shootout",
+    title: "Penalty Shooters 2",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.9,
+    plays: "4.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQdhHwvZFuvebUmX-oY1gDtn4si11AWamdvKTkWzWXjclpZDxZf4F5hE4wTSkZlykXGHFC6kM47NTWxLHdXsEsI6cwK6r62eWIlwwXVzLHWNNdvomIo46AQSXixsWa0sp3TacCVWrN9pZw8E3FQhuSIOM4-G9yBzSDLadLtuQSXLMIRdFpTgchll69A0U/s800/Soccar%20Car.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Compete in the world tournament! Curve your shots past the keeper's gloves, then switch jerseys to make clutch goalie saves.",
+    badge: "Football"
+  },
+  {
+    id: "sports-basketball-stars",
+    title: "Basketball Stars Pro",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.8,
+    plays: "3.6M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisVwvYm675_SxfCPmZC23WOM2wsdcdfdsG5gIKzocCkJWkfaDoEX5weDuqE2HUWhofpbzS4derxMt0e9au8_udAm2ShU-6W5m5S2Bh7IIjdGTDnXNaGQtjhKuCBAQRUHvHq-E3_lcP2EsGSnZbRM7hohzdR_be9510JkrQ3fAy86zAcdEwitan8IWf6OM/s800/snipers.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/combat-online-game.html",
+    embedUrl: "https://www.gameflare.com/embed/combat-online/",
+    description: "Fast-paced 1v1 and 2v2 street hoops. Cross up defenders with ankle-breaking dribbles, sink buzzer-beater three-pointers, and throw down monster dunks.",
+    badge: "Hoops"
+  },
+  {
+    id: "sports-8ball-pool",
+    title: "8 Ball Classic Pool",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.9,
+    plays: "4.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwrXHHO8ynOwBl0Jc7VoLSLZZ7iRoZ5CSEpeLtmL5wtQuUnQkd_ihOrxoPRNCGvZPyth40Oa-fQ5l6h3L6HSJtKJpax9Y9tRzAAvQvOWtvogxHpTbCcQ0Gm1EUq67BdqjybJGfPoxVXXQShkUusZLSPJ8Phb19iI5upNA94EiJ8GdUIIqVdWj4FmXHtso/s800/sniper%20battle.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Ultra-precise billiards with ball spin mechanics, guideline trajectories, and competitive multi-table tournament brackets.",
+    badge: "Billiards"
+  },
+  {
+    id: "sports-tennis-open",
+    title: "Grand Slam Tennis",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.7,
+    plays: "1.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwpIrE5vGf-K061tP8y_ss8YFojvR7U3CguLVo4kYQvXWUcvJnPYb_QZT6PjRd1HQzPPUcVSJCKlHtbkvTS1HZ648PoO4ufs6FxNQfsOTNt9kGecZ4N1B96spazHMREsTQc005PXFX8Q2IFAtYOmmSh21Xs4iqVEnl5I7uLZu-S0dMh2sEkYAGIdPRtkM/s800/sniper%20shot.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Master baseline topspin rallies, slice drop shots, and 125 MPH aces on clay, grass, and hard courts.",
+    badge: "Tennis"
+  },
+  {
+    id: "sports-retro-bowl-football",
+    title: "Retro Gridiron Bowl",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.9,
+    plays: "5.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5WhniV6KW_uYgMxyOj8fmgvF7KyE2euFmfojmDqQDMTk1D-aSztbiFI1dSPk5tPOgfDFJPsOzprPoAd_5Zf771tlEOeweaU-4KTh7a7-olYrz4MAEdYOkPM6gOZaeG8LX0_AKVXpaf6VAZ7Lrq9EiAQzpcEPeEWJsAIthehTy-0spQipRC8Oe5PZLk30/s800/race%20servival.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/blog-page.html",
+    embedUrl: "https://www.gameflare.com/embed/race-survival-arena-king/",
+    description: "Manage your NFL franchise roster, call clutch play-action passes, and lead your team to Championship glory in 8-bit style.",
+    badge: "All-Star"
+  },
+  {
+    id: "sports-skate-hooligans",
+    title: "Skate Park Hooligans",
+    category: "sports",
+    categoryName: "Sports Games",
+    genre: "Sports",
+    rating: 4.8,
+    plays: "1.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBmXZNKfsOKeNjxdidTrXNmeOXoIg9rVscCFky8tcxsnzVtZOGLf6esTR6owIE-QPfuvixBEATQ6fHFZ3kV6X6q6Kp64H1c7ngBop1rvy6QnER2-DB1wiKGi9Vk0eoTw1MhgCDmVso7Dgpsg6iFTSmu8wVnwTtiKmaiw9yRqMMss8IwZfriAcad1djKxQ/s800/heros%20of%20war.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Grind down concrete rails, ollie over subway turnstiles, and evade the security officer on your customized deck.",
+    badge: "Skate"
+  },
+
+  // ==========================================
+  // SECTION 12: STRATEGY GAMES (6 Games)
+  // ==========================================
+  {
+    id: "strategy-kingdom-rush",
+    title: "Kingdom Defense Frontiers",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.9,
+    plays: "4.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM6q6AeoiEdL0084vff69IUWPjxUb_dEcbHFhJ4Lfd5wznlVLkyVWT-91JZ-44kuFlw478c7gvzPfeZAEtdRassFSqNTesXoLJ6cSG-XXnVWQfdVIhauNw8mbHXhaSUVnjrTDGwcvG9o6BUlQT334uTsogn5hzFEUHe_P77GCHo55TeOagSH7kdfosjbA/s800/good%20game%20empire.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Deploy archer spires, mage towers, and heavy artillery barracks. Summon legendary heroes and rain meteors on orc legions.",
+    badge: "Tower Defense"
+  },
+  {
+    id: "strategy-age-of-war",
+    title: "Age of War Classic",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.9,
+    plays: "6.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPu_iUlMat1BCQYKPknR_zyW_5pUSCK3YvPABLNSfrGpmoB92lm0RONa53ytmOyiOw726m_Cheu8aDKTe0WL93ELSbebDr0Jcdb-ISm4AqlglNLxJH-Hw7bRSjVm0pg7Ott9usFtTvr62Qbe4Xv_EM18PYBCnJmghpiUvFtfq3u0DkLlcqXjsTwzV5jtI/s800/cartoon%20tanks.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/evo-game.html",
+    embedUrl: "https://www.gameflare.com/embed/evo/",
+    description: "Evolve from cavemen riding dinosaurs to medieval knights, renaissance musketeers, and futuristic laser tanks across history.",
+    badge: "Timeless"
+  },
+  {
+    id: "strategy-civilization-builder",
+    title: "Forge of Civilizations",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.8,
+    plays: "1.4M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqBy_vW1DI1YGgTdOT7GJJF-zu2Ug4G2Vq9UANtMWxtlxBeplZfs4Pfu8gzbtJY1b3qLnIXEaMnGx2ZerVQlBf5USn1FDuL2Xq6U5hG7eud-T3xiiGriJW0Lq_Bnzbh44IzNICgOauxas25Z3aRAh-oaQZ6zp13qaSi7GU8YoTZjN3p9GNP5m_mLiXBiI/s800/freezoo.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Harvest resources, research technological innovations, sign trade treaties, and expand your empire across hex tile maps.",
+    badge: "4X Strategy"
+  },
+  {
+    id: "strategy-bloons-td",
+    title: "Bloons Tower Defense 5",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.9,
+    plays: "7.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP5kafWdplQPthn14_sV9bNl6NrSZCE15pGusGj3S66LjuJc8bDoqtdr1qYSQzCuCe6nwxsytBr2q6ouyYwwbj02qRrOh_tNBYiPy12PkxQaHdNwc3wSXUP_Ur02Aqy7nXYncTt2NtFWL6U5d9k81C1EV8khucOctG0s1GTxPq7zXaMUFMV60g5NpCvCA/s800/3FOOT%20NINIJA.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Position dart monkeys, sniper monkeys, and super monkeys to pop incoming balloon waves before they reach the exit.",
+    badge: "Masterpiece"
+  },
+  {
+    id: "strategy-island-warfare",
+    title: "Battle Islands 1944",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.7,
+    plays: "930K",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigx4D1V4a79bDrBXn7YbcWvCR6jj4oWupgk6j8U8uKbJTAyf5Y0fJyAhp3z1rLMi9f4Hb4RBQAEDfMtA8SBfuL-cnrcIX-dJ7IZs8lABVrhAF5fFtkssNoE5Lwnn_zHNGy9fUORccchp9S90ZswZ4nffBtk8vcT7-nIUV2zRuiuAkUOdADs7Vk-4gHAeI/s800/battle%20royal.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Command Pacific WWII amphibious landings, airstrikes, and mechanized tank divisions to capture enemy atolls.",
+    badge: "War"
+  },
+  {
+    id: "strategy-chess-grandmaster",
+    title: "Master Chess Pro",
+    category: "strategy",
+    categoryName: "Strategy Games",
+    genre: "Strategy",
+    rating: 4.9,
+    plays: "2.6M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGwxyFWNnKpvAYxoClpUgVZCgU-ODHBQYRsC8S8xc0U3HerhtQoUgnbkpeygGxJ42z3ZlPeNt07jH0YYHCHao6NsPbE1vZlCM_owpTw3ic8NFA_jaWmOwscr9bDodXnaI2VH57rtS80PcSpyaq6eylWfNjL9yl5_bx1Ew5X68uZv9vbt1btfNKse1dRNw/s800/dwad%20awr.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Test your analytical foresight against intelligent chess engines calibrated from novice (800 ELO) to Grandmaster (2800 ELO).",
+    badge: "Intellect"
+  },
+
+  // ==========================================
+  // SECTION 13: JUMPING GAMES (6 Games)
+  // ==========================================
+  {
+    id: "jumping-doodle-jump",
+    title: "Doodle Jump Deluxe",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.9,
+    plays: "5.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhL9YrTlzi61rX1ukEeFXOMgNolPLL_vMRyEh4wduV_I4b3XmunSk-SY3KOd-sBwlCjiemI_lnTdbEsC4LBm9GGhYHYKIvtK1-z2jXUxzA-3UZTlZb_ZYX2yBhN5zyHSOfDV8319KulYG48DTZ19qkDQi8vqiQEL9Aw5uu0NVXLQ1mXB26w6HvKZSzi948/s800/stickey.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Bounce endlessly into outer space! Land on moving springs, equip propeller hats and jetpacks, and shoot black hole monsters.",
+    badge: "Iconic"
+  },
+  {
+    id: "jumping-geometry-dash-web",
+    title: "Geometry Jump Neon",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.9,
+    plays: "8.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBmXZNKfsOKeNjxdidTrXNmeOXoIg9rVscCFky8tcxsnzVtZOGLf6esTR6owIE-QPfuvixBEATQ6fHFZ3kV6X6q6Kp64H1c7ngBop1rvy6QnER2-DB1wiKGi9Vk0eoTw1MhgCDmVso7Dgpsg6iFTSmu8wVnwTtiKmaiw9yRqMMss8IwZfriAcad1djKxQ/s800/heros%20of%20war.JPG",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Rhythm-based platformer syncing jumps, rocket flips, and gravity pads to high-energy electronic dance beats. Instant restart!",
+    badge: "Hardcore"
+  },
+  {
+    id: "jumping-only-up-parkour",
+    title: "Only Jump Up 3D",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.8,
+    plays: "2.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyBDybs7zJ0xkNEGYyPXkw3xwzSNTcBj5dVD0eM17Fye8VZ5qgLbI7PcuzzbGl5IrOUuUnXgSc-pyByZFv3-Z8sv8qd9KGPEBpP_TWOR8AiwHqikFwFLWBzYuN9FrySkS03jS1yxu1Q9jMYs7mk8xbKRSQn1UMxdhB8y9suiKtocQj6_Baah420T0su1o/s800/Run%20Ninja%20Run%202.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/garrys-mod-game.html",
+    embedUrl: "https://www.gameflare.com/embed/garry-s-mod/",
+    description: "Climb sky-high through floating cars, pipes, beds, and crane scaffolding. One false step sends you tumbling back down!",
+    badge: "Adrenaline"
+  },
+  {
+    id: "jumping-vex-7-challenge",
+    title: "Vex 7 Stickman Jump",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.9,
+    plays: "4.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8Fy5udtkSDKXuT6eRcE0Huq5EIW5YUsuvZ1XHbJeWEKnOisyVu7cQQKxAzojQAbllRw46WDYt2cs4F8ipyRzkR_FYp0YOrcGftq49XaRiloJo4Rze0MRPLpmLjQrVzECJrXq_2ftYoXR-3lIGGuHlQKqloROqZRilef52-Abt2LuYLvN10yq8bX57YOs/s800/Dragen%20Warrior.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/sticky-ninja-academy-game.html",
+    embedUrl: "https://www.gameflare.com/embed/sticky-ninja-academy/",
+    description: "The pinnacle of stickman precision jumping! Wall-jump between circular buzz-saws, dodge spikes, and unlock dark tower act rewards.",
+    badge: "Precision"
+  },
+  {
+    id: "jumping-happy-hop",
+    title: "Happy Hop: Kawaii Jump",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.7,
+    plays: "1.1M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVZWeL5qcuYOkAqCR7Mzd5_Q_nit9SRlWq4yYMQbAxtDBsY25xgraOL5a8BY68DsnzcFTqKRN6jNGNL_7nqvB9RiMyLfHkaVtSBOH_IsUJMVf5Ra3sF58ogEHaNLXL9dgX-i_TqO8qp1W2O82m6V6xpXf4akibgfTb8nDKH0znXHKioYsaYdpOyrbtC-M/s800/Ninja%20Land.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/ninja-land-game.html",
+    embedUrl: "https://www.gameflare.com/embed/ninja-land/",
+    description: "Adorable infinite hopper where you tap left or right to step onto sturdy clouds before brittle ones collapse beneath you.",
+    badge: "Cute"
+  },
+  {
+    id: "jumping-color-switch",
+    title: "Color Switch Jump",
+    category: "jumping",
+    categoryName: "Jumping Games",
+    genre: "Jumping",
+    rating: 4.8,
+    plays: "3.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAQB2Y-wL0QnNivmbkuhSqaS05HNbbRWelId9sGkKFwQvm3yshMZQNOqINI0oMIB0g9Nqhc_D2DdOVdNJ0c5UsKAApq3DsQ-BQJVMaYEq46VofP4rikQ2Os5oj93dpo3KhE5x1JXfDU4hlJk6svAk7sDQwafPArHxVk_tDkL_9AB_fTH7DLuk6ZE-a-l0/s800/Ninja%20Mafia.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/run-ninja-run-2-game.html",
+    embedUrl: "https://www.gameflare.com/embed/run-ninja-run-2/",
+    description: "Tap to keep the orb afloat. Only pass through rotating obstacle barriers when their color matches your current orb hue.",
+    badge: "Reflex"
+  },
+
+  // ==========================================
+  // SECTION 14: CARD & BOARD GAMES (6 Games)
+  // ==========================================
+  {
+    id: "card-klondike-solitaire",
+    title: "Classic Klondike Solitaire",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Card",
+    rating: 4.9,
+    plays: "6.5M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisVwvYm675_SxfCPmZC23WOM2wsdcdfdsG5gIKzocCkJWkfaDoEX5weDuqE2HUWhofpbzS4derxMt0e9au8_udAm2ShU-6W5m5S2Bh7IIjdGTDnXNaGQtjhKuCBAQRUHvHq-E3_lcP2EsGSnZbRM7hohzdR_be9510JkrQ3fAy86zAcdEwitan8IWf6OM/s800/snipers.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "The timeless single-player card patience game. Draw 1 or 3 cards, build tableau sequences in alternating colors, and clear all 4 suits.",
+    badge: "Evergreen"
+  },
+  {
+    id: "card-uno-online",
+    title: "Duo Cards Friends",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Card",
+    rating: 4.9,
+    plays: "4.8M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwrXHHO8ynOwBl0Jc7VoLSLZZ7iRoZ5CSEpeLtmL5wtQuUnQkd_ihOrxoPRNCGvZPyth40Oa-fQ5l6h3L6HSJtKJpax9Y9tRzAAvQvOWtvogxHpTbCcQ0Gm1EUq67BdqjybJGfPoxVXXQShkUusZLSPJ8Phb19iI5upNA94EiJ8GdUIIqVdWj4FmXHtso/s800/sniper%20battle.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Match color or number, drop Draw-4 wild cards, Reverse the turn order, and don't forget to shout when you hold your final card!",
+    badge: "Party"
+  },
+  {
+    id: "card-ludo-classic",
+    title: "Ludo King Star",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Board",
+    rating: 4.8,
+    plays: "5.7M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwpIrE5vGf-K061tP8y_ss8YFojvR7U3CguLVo4kYQvXWUcvJnPYb_QZT6PjRd1HQzPPUcVSJCKlHtbkvTS1HZ648PoO4ufs6FxNQfsOTNt9kGecZ4N1B96spazHMREsTQc005PXFX8Q2IFAtYOmmSh21Xs4iqVEnl5I7uLZu-S0dMh2sEkYAGIdPRtkM/s800/sniper%20shot.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Roll the lucky 6, march your 4 tokens safely out of the base, capture opponent tokens, and race into the central victory home.",
+    badge: "Family"
+  },
+  {
+    id: "card-monopoly-board",
+    title: "Capitalist Board Empire",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Board",
+    rating: 4.8,
+    plays: "3.3M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-JnvxMB66En3xuw_x0T5DeFQfWucthSyzlJ1IxKwtlkD7HevlArZ77OMb4XxbmYKzKktL5ZjvEIgRzFK_LzNur0BposL-5uhwl9zfjR79e7l6ra0NhouQiCLPL1YroqHBnSdGvtUMgMZtki9jyhLbnl51hegylEhupxpK3uIqPpgfh_Ak6mgrBLvSFSg/s800/desert%20claw%20rising.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/heros-of-war-game.html",
+    embedUrl: "https://www.gameflare.com/embed/heroes-of-war/",
+    description: "Buy prestigious city avenues, erect luxury hotels, collect hefty rent from rivals, and trade properties to bankrupt competitors.",
+    badge: "Tycoon"
+  },
+  {
+    id: "card-spades-plus",
+    title: "Spades Royale Pro",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Card",
+    rating: 4.7,
+    plays: "1.9M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigfVbgvGlNAD9b-GecW7iI-ePaNAVqiejTXD3MWxKrM_2gk7Eu184hsgfbnmFRdI4Ei9zd186lC1MRsORNQ_b1s4plxY3X6dciVNBxjo_bW0fLEMa4QZ9qLJJ_BJDC-Gccy_rNen0afXveJR0TizfDj6yfWmQaNxjfQzkoOdwBYKTnWEcYLL-LI1M4-nE/s800/zombie%20sniping.png",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Strategic partnership trick-taking card game. Bid your contracts accurately, trump leads with Spades, and avoid sandbag penalties.",
+    badge: "Strategy"
+  },
+  {
+    id: "card-checkers-multiplayer",
+    title: "Master Checkers 3D",
+    category: "card",
+    categoryName: "Card & Board Games",
+    genre: "Board",
+    rating: 4.8,
+    plays: "2.2M",
+    image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8Fy5udtkSDKXuT6eRcE0Huq5EIW5YUsuvZ1XHbJeWEKnOisyVu7cQQKxAzojQAbllRw46WDYt2cs4F8ipyRzkR_FYp0YOrcGftq49XaRiloJo4Rze0MRPLpmLjQrVzECJrXq_2ftYoXR-3lIGGuHlQKqloROqZRilef52-Abt2LuYLvN10yq8bX57YOs/s800/Dragen%20Warrior.jpg",
+    playUrl: "https://JustGamezu.blogspot.com/p/forest-hunter-game.html",
+    embedUrl: "https://play2048.co/",
+    description: "Diagonal board tactics! Leap over opponent draught pieces, crown your kings on the back row, and sweep the checkered board.",
+    badge: "Classic"
+  }
+];
+
+        let activeGameId = null;
+
+        // Initialize Render & Routing
+        document.addEventListener('DOMContentLoaded', () => {
+            renderGameCards(JUST_GAMES);
+            handleHashRoute();
+            window.addEventListener('hashchange', handleHashRoute);
+        });
+
+        // Render Game Cards into Grid
+        function renderGameCards(gamesList) {
+            const grid = document.getElementById('mainGamesGrid');
+            if (!grid) return;
+            
+            grid.innerHTML = gamesList.map(game => `
+                <article class="game-card" data-category="${game.category}" onclick="openGameTheater('${game.id}')" title="Play ${game.title} Online">
+                    <div class="card-thumb-wrap">
+                        <span class="card-badge-rating">&#9733; ${game.rating}</span>
+                        <span class="card-badge-plays">${game.plays}</span>
+                        <img src="${game.image}" alt="${game.title}" loading="lazy" width="130" height="110">
+                        <div class="card-play-overlay">&#9654;</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-genre">${game.genre}</div>
+                        <h3 class="card-title">${game.title}</h3>
+                    </div>
+                </article>
+            `).join('');
+
+            const badge = document.getElementById('gamesCountBadge');
+            if (badge) badge.textContent = `${gamesList.length} Titles Available`;
+        }
+
+        // SPA View Switcher
+        function showView(viewId) {
+            document.querySelectorAll('.spa-view').forEach(view => view.classList.remove('active'));
+            document.querySelectorAll('.nav-menu a').forEach(link => link.classList.remove('active'));
+
+            const targetView = document.getElementById(`view-${viewId}`);
+            if (targetView) {
+                targetView.classList.add('active');
+            } else {
+                document.getElementById('view-home').classList.add('active');
+            }
+
+            const activeLink = document.querySelector(`.nav-menu a[data-view="${viewId}"]`);
+            if (activeLink) activeLink.classList.add('active');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // URL Hash Routing
+        function handleHashRoute() {
+            const hash = window.location.hash.replace('#', '');
+            if (!hash || hash === 'home') {
+                showView('home');
+            } else if (['about', 'contact', 'privacy', 'disclaimer', 'terms', 'blog'].includes(hash)) {
+                showView(hash);
+            } else if (hash.startsWith('play-')) {
+                const gameId = hash.replace('play-', '');
+                showView('home');
+                openGameTheater(gameId);
+            }
+        }
+
+        // Filter Games by Category
+        function filterGamesByCategory(category, btnElement) {
+            document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+
+            const heading = document.getElementById('catalogHeading');
+
+            if (category === 'all') {
+                if (heading) heading.innerHTML = '<span>ðŸŽ®</span> All Browser Games Catalog (101 Games)';
+                renderGameCards(JUST_GAMES);
+            } else if (category === 'featured') {
+                if (heading) heading.innerHTML = '<span>ðŸ”¥</span> Hero Spotlight Hits (Official 8 User Games)';
+                const spotlightIds = ['body-drop-3d', 'racing-horizon', 'garrys-mod', 'basket-blitz-2', 'soldier-of-homeland-sahara', 'g-wagon-city-driver', 'super-rock-climber', 'wolf-life-simulator'];
+                renderGameCards(JUST_GAMES.filter(g => spotlightIds.includes(g.id) || g.badge === 'Spotlight'));
+            } else if (category === 'action') {
+                if (heading) heading.innerHTML = '<span>ðŸŽ¯</span> Action, Fighting & Shooter Games';
+                const actionCats = ['fighting', 'sniper', 'shooting2', 'action'];
+                renderGameCards(JUST_GAMES.filter(g => actionCats.includes(g.category.toLowerCase()) || (g.genre && (g.genre.toLowerCase().includes('action') || g.genre.toLowerCase().includes('shooter') || g.genre.toLowerCase().includes('tactical')))));
+            } else if (category === 'physics') {
+                if (heading) heading.innerHTML = '<span>ðŸ§—</span> Physics, Climbing & Ragdoll Games';
+                const physIds = ['body-drop-3d', 'super-rock-climber', 'garrys-mod', 'jumping-vex-7-challenge', 'funny-silly-ragdoll', 'puzzle-cut-the-rope'];
+                renderGameCards(JUST_GAMES.filter(g => g.category.toLowerCase() === 'physics' || (g.genre && (g.genre.toLowerCase().includes('physics') || g.genre.toLowerCase().includes('ragdoll') || g.genre.toLowerCase().includes('climbing'))) || physIds.includes(g.id)));
+            } else if (category === 'simulation') {
+                if (heading) heading.innerHTML = '<span>ðŸº</span> Wildlife & Simulation Games';
+                renderGameCards(JUST_GAMES.filter(g => g.category.toLowerCase() === 'adventure' || g.category.toLowerCase() === 'simulation' || (g.genre && (g.genre.toLowerCase().includes('simulation') || g.genre.toLowerCase().includes('simulator'))) || g.id === 'wolf-life-simulator' || g.id === 'my-free-zoo-3d'));
+            } else {
+                if (heading) heading.innerHTML = `<span>ðŸŽ®</span> ${category.toUpperCase()} Games`;
+                const filtered = JUST_GAMES.filter(g => g.category.toLowerCase() === category.toLowerCase() || (g.genre && g.genre.toLowerCase().includes(category.toLowerCase())));
+                renderGameCards(filtered);
+            }
+        }
+
+        // Search Games Instantly
+        function handleGameSearch(query) {
+            const q = query.trim().toLowerCase();
+            if (!q) {
+                renderGameCards(JUST_GAMES);
+                return;
+            }
+            const results = JUST_GAMES.filter(g => 
+                g.title.toLowerCase().includes(q) || 
+                g.genre.toLowerCase().includes(q) || 
+                g.description.toLowerCase().includes(q)
+            );
+            renderGameCards(results);
+        }
+
+        // Open Game Theater Modal
+        function openGameTheater(gameId) {
+            const game = JUST_GAMES.find(g => g.id === gameId);
+            if (!game) return;
+
+            activeGameId = game.id;
+            document.getElementById('theaterTitle').textContent = game.title;
+            document.getElementById('theaterGenre').textContent = `${game.genre} • High-Performance WebGL`;
+            document.getElementById('theaterDescription').textContent = game.description;
+            let controlsText = game.controls || 'ðŸŽ® Controls: WASD or Arrow Keys to Move â€¢ Spacebar for Action â€¢ Mouse to Aim / Click';
+            if (game.id === 'body-drop-3d') {
+                controlsText = 'ðŸŽ® Controls: Mouse click or Touch to drop and aim ragdolls. Spacebar to reset course.';
+            } else if (game.id === 'racing-horizon') {
+                controlsText = 'ðŸŽ® Controls: WASD or Arrow Keys to steer and accelerate. Spacebar for Handbrake Drift. Shift for Nitro.';
+            } else if (game.id === 'garrys-mod') {
+                controlsText = 'ðŸŽ® Controls: WASD to Move. Mouse to Look and Aim. Left Click to fire Physics Gun. Q for Spawn Menu.';
+            } else if (game.id === 'basket-blitz-2') {
+                controlsText = 'ðŸŽ® Controls: Drag and Flick Mouse or Swipe Finger to release basketball toward the hoop.';
+            } else if (game.id === 'soldier-of-homeland-sahara') {
+                controlsText = 'ðŸŽ® Controls: WASD to Move. Left Click to Shoot. Right Click to Aim (ADS). R to Reload. Spacebar to Jump.';
+            } else if (game.id === 'g-wagon-city-driver') {
+                controlsText = 'ðŸŽ® Controls: WASD or Arrows to Steer. Spacebar for Handbrake. C for Camera angles. F for Nitro/Refuel.';
+            } else if (game.id === 'super-rock-climber') {
+                controlsText = 'ðŸŽ® Controls: Click & Drag to aim hands. Release to grab holds. Spacebar to brace. R to restart pitch.';
+            } else if (game.id === 'wolf-life-simulator') {
+                controlsText = 'ðŸŽ® Controls: WASD to Move/Stalk. Spacebar to Pounce. Left Click / F to Bite. Q to Howl. E to Drink.';
+            }
+            document.getElementById('theaterControls').textContent = controlsText;
+
+            const iframe = document.getElementById('theaterIframe');
+            iframe.src = game.embedUrl;
+
+            document.getElementById('gameTheaterModal').classList.add('active');
+            updateFavoriteButtonState();
+        }
+
+        // Close Game Theater
+        function closeGameTheater() {
+            const modal = document.getElementById('gameTheaterModal');
+            modal.classList.remove('active');
+            const iframe = document.getElementById('theaterIframe');
+            iframe.src = '';
+            activeGameId = null;
+            if (window.location.hash.startsWith('#play-')) {
+                history.pushState(null, null, '#home');
+            }
+        }
+
+        // Reload Active Theater Game
+        function reloadTheaterGame() {
+            const iframe = document.getElementById('theaterIframe');
+            if (iframe && iframe.src) {
+                const src = iframe.src;
+                iframe.src = '';
+                setTimeout(() => { iframe.src = src; }, 100);
+                showToast('Reloading game engine...');
+            }
+        }
+
+        // Cross-Browser Fullscreen Toggle
+        function toggleTheaterFullscreen() {
+            const stage = document.getElementById('theaterStage');
+            const iframe = document.getElementById('theaterIframe');
+            const target = iframe || stage;
+
+            if (!document.fullscreenElement && !document.webkitFullscreenElement && !document.msFullscreenElement) {
+                if (target.requestFullscreen) {
+                    target.requestFullscreen();
+                } else if (target.webkitRequestFullscreen) {
+                    target.webkitRequestFullscreen();
+                } else if (target.msRequestFullscreen) {
+                    target.msRequestFullscreen();
+                }
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                } else if (document.msExitFullscreen) {
+                    document.msExitFullscreen();
+                }
+            }
+        }
+
+        // Favorite Toggle System (localStorage)
+        function toggleTheaterFavorite() {
+            if (!activeGameId) return;
+            let favs = [];
+            try {
+                favs = JSON.parse(localStorage.getItem('jg4u_favorites') || '[]');
+            } catch(e) { favs = []; }
+
+            const idx = favs.indexOf(activeGameId);
+            if (idx === -1) {
+                favs.push(activeGameId);
+                showToast('Game saved to your Favorites! ❤️');
+            } else {
+                favs.splice(idx, 1);
+                showToast('Game removed from Favorites.');
+            }
+            localStorage.setItem('jg4u_favorites', JSON.stringify(favs));
+            updateFavoriteButtonState();
+        }
+
+        function updateFavoriteButtonState() {
+            const btn = document.getElementById('theaterFavBtn');
+            if (!btn || !activeGameId) return;
+            let favs = [];
+            try { favs = JSON.parse(localStorage.getItem('jg4u_favorites') || '[]'); } catch(e) {}
+            if (favs.includes(activeGameId)) {
+                btn.innerHTML = '<span>❤️</span> Favorited';
+                btn.style.borderColor = '#ff0055';
+            } else {
+                btn.innerHTML = '<span>🤍</span> Favorite';
+                btn.style.borderColor = 'var(--border-color)';
+            }
+        }
+
+        // Share Game Link
+        function shareTheaterGame() {
+            if (!activeGameId) return;
+            const url = `${window.location.origin}${window.location.pathname}#play-${activeGameId}`;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(() => {
+                    showToast('Direct game link copied to clipboard! 📋');
+                }).catch(() => {
+                    prompt('Share this game URL:', url);
+                });
+            } else {
+                prompt('Share this game URL:', url);
+            }
+        }
+
+        // Contact Form Submission Handler
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const subject = document.getElementById('contactSubject').value;
+
+            showToast(`Thank you, ${name}! Your ${subject} was transmitted.`);
+            document.getElementById('contactForm').reset();
+        }
+
+        // Animated Toast Notifications
+        function showToast(msg) {
+            const toast = document.getElementById('toastPopup');
+            toast.textContent = msg;
+            toast.classList.add('visible');
+            setTimeout(() => {
+                toast.classList.remove('visible');
+            }, 3200);
+        }
+
+        // Keyboard Shortcuts
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeGameTheater();
+            }
+        });
+    </script>
+</body>
+</html>
